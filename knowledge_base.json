@@ -1,0 +1,3028 @@
+[
+  {
+    "questions": [
+      "Jaamacaddu xaggee ku taallaa?",
+      "CITYCOT xaggee ku taallaa?",
+      "Goobtee ayaan ka helayaa jaamacadda?",
+      "Where is CITYCOT University located?",
+      "Where can I find the university?",
+      "What is the university's location?"
+    ],
+    "questions_so": [
+      "Jaamacaddu xaggee ku taallaa?",
+      "CITYCOT xaggee ku taallaa?",
+      "Goobtee ayaan ka helayaa jaamacadda?"
+    ],
+    "questions_en": [
+      "Where is CITYCOT University located?",
+      "Where can I find the university?",
+      "What is the university's location?"
+    ],
+    "so": "CITYCOT University waxay ku taallaa Boosaaso, Puntland. Main Campus-ku wuxuu ku yaallaa 30th Street, dhanka galbeed ee Isbitaalka Qaaxada ee Boosaaso. Jaamacaddu sidoo kale waxay leedahay xarumo kale oo ay ka mid yihiin Al-Nakheel Building, Language Centre-ka Yasmin Plaza iyo Carmo Campus.",
+    "en": "CITYCOT University is located in Bosaso, Puntland. The Main Campus is on 30th Street, west of Bosaso TB Hospital. The university also has other locations, including Al-Nakheel Building, the Language Centre at Yasmin Plaza, and Carmo Campus.",
+    "source": "CITYCOT_Reception.docx",
+    "id": "citycot_reception_1"
+  },
+  {
+    "questions": [
+      "Xafiisyadu goorma ayay furan yihiin?",
+      "Saacadaha shaqada jaamacaddu waa imisa?",
+      "Goorma ayaan xafiisyada imaan karaa?",
+      "What are the university office hours?",
+      "When are the offices open?",
+      "What time can I visit the university offices?"
+    ],
+    "questions_so": [
+      "Xafiisyadu goorma ayay furan yihiin?",
+      "Saacadaha shaqada jaamacaddu waa imisa?",
+      "Goorma ayaan xafiisyada imaan karaa?"
+    ],
+    "questions_en": [
+      "What are the university office hours?",
+      "When are the offices open?",
+      "What time can I visit the university offices?"
+    ],
+    "so": "Xafiisyada jaamacaddu waxay furan yihiin Sabtida ilaa Khamiista, laga bilaabo 7:30 subaxnimo ilaa 12:00 duhurnimo, iyo 4:00 galabnimo ilaa 8:00 fiidnimo. Jimcaha xafiisyadu way xiran yihiin.",
+    "en": "The university offices are open from Saturday to Thursday, from 7:30 AM to 12:00 PM and from 4:00 PM to 8:00 PM. The offices are closed on Fridays.",
+    "source": "CITYCOT_Reception.docx",
+    "id": "citycot_reception_2"
+  },
+  {
+    "questions": [
+      "Telefoonka jaamacaddu waa imisa?",
+      "Lambarkee ayaan wacaa haddii aan caawimaad u baahdo?",
+      "Sideen ula xiriiri karaa CITYCOT?",
+      "What is the university's phone number?",
+      "Which number can I call for assistance?",
+      "How can I contact CITYCOT University?"
+    ],
+    "questions_so": [
+      "Telefoonka jaamacaddu waa imisa?",
+      "Lambarkee ayaan wacaa haddii aan caawimaad u baahdo?",
+      "Sideen ula xiriiri karaa CITYCOT?"
+    ],
+    "questions_en": [
+      "What is the university's phone number?",
+      "Which number can I call for assistance?",
+      "How can I contact CITYCOT University?"
+    ],
+    "so": "Waxaad CITYCOT University kala xiriiri kartaa lambarkan 4999931. Wac lambarkan haddii aad u baahan tahay macluumaad ama caawimaad.",
+    "en": "You can contact CITYCOT University at 4999931. Call this number if you need information or assistance.",
+    "source": "CITYCOT_Reception.docx",
+    "id": "citycot_reception_3"
+  },
+  {
+    "questions": [
+      "Xafiiska Admission-ku xaggee ku yaallaa?",
+      "Xafiisyada Registration iyo Examination xaggee yaallaan?",
+      "Xafiiska Finance-ku xaggee ku yaallaa?",
+      "Where is the Admission Office located?",
+      "Where are the Registration and Examination Offices?",
+      "Where can I find the Finance Office?"
+    ],
+    "questions_so": [
+      "Xafiiska Admission-ku xaggee ku yaallaa?",
+      "Xafiisyada Registration iyo Examination xaggee yaallaan?",
+      "Xafiiska Finance-ku xaggee ku yaallaa?"
+    ],
+    "questions_en": [
+      "Where is the Admission Office located?",
+      "Where are the Registration and Examination Offices?",
+      "Where can I find the Finance Office?"
+    ],
+    "so": "Xafiisyada Admission, Registration iyo Examination waxay ku yaallaan qaybta Al-Nakheel. Xafiiska Finance-ku wuxuu ku yaallaa qaybta Horseed.",
+    "en": "The Admission, Registration, and Examination Offices are located in the Al-Nakheel section. The Finance Office is located in the Horseed section.",
+    "source": "CITYCOT_Reception.docx",
+    "id": "citycot_reception_4"
+  },
+  {
+    "questions": [
+      "Website-ka jaamacaddu waa kee?",
+      "CITYCOT baraha bulshada ma ku leedahay?",
+      "Xaggee kala socon karaa wararka jaamacadda?",
+      "What is the university's website?",
+      "Is CITYCOT University on social media?",
+      "Where can I follow university updates?"
+    ],
+    "questions_so": [
+      "Website-ka jaamacaddu waa kee?",
+      "CITYCOT baraha bulshada ma ku leedahay?",
+      "Xaggee kala socon karaa wararka jaamacadda?"
+    ],
+    "questions_en": [
+      "What is the university's website?",
+      "Is CITYCOT University on social media?",
+      "Where can I follow university updates?"
+    ],
+    "so": "Website-ka rasmiga ah ee jaamacaddu waa www.citycot.edu.so. Waxaad sidoo kale isticmaali kartaa Student Portal-ka. Baraha bulshada waxaad ka raadin kartaa CITYCOT University adigoo adeegsanaya Facebook, Instagram, TikTok, YouTube iyo LinkedIn.",
+    "en": "The official university website is www.citycot.edu.so. You can also use the Student Portal. You can follow CITYCOT University on Facebook, Instagram, TikTok, YouTube, and LinkedIn.",
+    "source": "CITYCOT_Reception.docx",
+    "id": "citycot_reception_5"
+  },
+  {
+    "questions": [
+      "Haddii aan jawaabta su'aashayda waayo maxaan sameeyaa?",
+      "Yaan la xiriiraa haddii aan caawimaad u baahdo?",
+      "Sideen ku heli karaa macluumaad dheeraad ah?",
+      "What should I do if I cannot find an answer?",
+      "Who can I contact if I need more help?",
+      "How can I get further assistance?"
+    ],
+    "questions_so": [
+      "Haddii aan jawaabta su'aashayda waayo maxaan sameeyaa?",
+      "Yaan la xiriiraa haddii aan caawimaad u baahdo?",
+      "Sideen ku heli karaa macluumaad dheeraad ah?"
+    ],
+    "questions_en": [
+      "What should I do if I cannot find an answer?",
+      "Who can I contact if I need more help?",
+      "How can I get further assistance?"
+    ],
+    "so": "Haddii aad u baahan tahay caawimaad dheeraad ah, waxaad jaamacadda kala xiriiri kartaa lambarka 4999931.",
+    "en": "If you need further assistance, you can contact the university by calling 4999931.",
+    "source": "CITYCOT_Reception.docx",
+    "id": "citycot_reception_6"
+  },
+  {
+    "questions": [
+      "Lacagta semester-ku waa imisa?",
+      "Immisa ayaan bixinayaa semester-kii?",
+      "Kharashka waxbarashadu waa imisa?",
+      "How much is the semester tuition fee?",
+      "How much do I pay per semester?",
+      "What is the tuition fee?"
+    ],
+    "questions_so": [
+      "Lacagta semester-ku waa imisa?",
+      "Immisa ayaan bixinayaa semester-kii?",
+      "Kharashka waxbarashadu waa imisa?"
+    ],
+    "questions_en": [
+      "How much is the semester tuition fee?",
+      "How much do I pay per semester?",
+      "What is the tuition fee?"
+    ],
+    "so": "Waan kuu sheegi karaa. Barnaamijkee ayaad dhigataa: Health Science, Medical Laboratory, IT, Business, Marine mise Agriculture?",
+    "en": "I can help you with that. Which program are you studying: Health Science, Medical Laboratory, IT, Business, Marine, or Agriculture?",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_1"
+  },
+  {
+    "questions": [
+      "Health Science semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Health Science?",
+      "Lacagta semester-ka Health Science waa imisa?",
+      "How much is the Health Science semester fee?",
+      "How much does Health Science cost per semester?",
+      "What is the tuition fee for Health Science?"
+    ],
+    "questions_so": [
+      "Health Science semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Health Science?",
+      "Lacagta semester-ka Health Science waa imisa?"
+    ],
+    "questions_en": [
+      "How much is the Health Science semester fee?",
+      "How much does Health Science cost per semester?",
+      "What is the tuition fee for Health Science?"
+    ],
+    "so": "Haddii aad dhigato Health Science, lacagta semester-kaagu waa $250.",
+    "en": "If you are studying Health Science, your semester fee is $250.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_2"
+  },
+  {
+    "questions": [
+      "Medical Laboratory semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Medical Laboratory?",
+      "Lacagta semester-ka Medical Laboratory waa imisa?",
+      "How much is the Medical Laboratory semester fee?",
+      "How much does Medical Laboratory cost per semester?",
+      "What is the tuition fee for Medical Laboratory?"
+    ],
+    "questions_so": [
+      "Medical Laboratory semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Medical Laboratory?",
+      "Lacagta semester-ka Medical Laboratory waa imisa?"
+    ],
+    "questions_en": [
+      "How much is the Medical Laboratory semester fee?",
+      "How much does Medical Laboratory cost per semester?",
+      "What is the tuition fee for Medical Laboratory?"
+    ],
+    "so": "Haddii aad dhigato Medical Laboratory, lacagta semester-kaagu waa $300.",
+    "en": "If you are studying Medical Laboratory, your semester fee is $300.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_3"
+  },
+  {
+    "questions": [
+      "IT semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa IT?",
+      "Lacagta semester-ka IT waa imisa?",
+      "How much is the IT semester fee?",
+      "How much does IT cost per semester?",
+      "What is the tuition fee for IT?"
+    ],
+    "questions_so": [
+      "IT semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa IT?",
+      "Lacagta semester-ka IT waa imisa?"
+    ],
+    "questions_en": [
+      "How much is the IT semester fee?",
+      "How much does IT cost per semester?",
+      "What is the tuition fee for IT?"
+    ],
+    "so": "Haddii aad dhigato IT, lacagta semester-kaagu waa $280.",
+    "en": "If you are studying IT, your semester fee is $280.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_4"
+  },
+  {
+    "questions": [
+      "Business semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Business?",
+      "Lacagta semester-ka Business waa imisa?",
+      "How much is the Business semester fee?",
+      "How much does Business cost per semester?",
+      "What is the tuition fee for Business?"
+    ],
+    "questions_so": [
+      "Business semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Business?",
+      "Lacagta semester-ka Business waa imisa?"
+    ],
+    "questions_en": [
+      "How much is the Business semester fee?",
+      "How much does Business cost per semester?",
+      "What is the tuition fee for Business?"
+    ],
+    "so": "Haddii aad dhigato Business, lacagta semester-kaagu waa $240.",
+    "en": "If you are studying Business, your semester fee is $240.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_5"
+  },
+  {
+    "questions": [
+      "Marine semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Marine?",
+      "Lacagta semester-ka Marine waa imisa?",
+      "How much is the Marine semester fee?",
+      "How much does Marine cost per semester?",
+      "What is the tuition fee for Marine?"
+    ],
+    "questions_so": [
+      "Marine semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Marine?",
+      "Lacagta semester-ka Marine waa imisa?"
+    ],
+    "questions_en": [
+      "How much is the Marine semester fee?",
+      "How much does Marine cost per semester?",
+      "What is the tuition fee for Marine?"
+    ],
+    "so": "Haddii aad dhigato Marine, lacagta semester-kaagu waa $80.",
+    "en": "If you are studying Marine, your semester fee is $80.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_6"
+  },
+  {
+    "questions": [
+      "Agriculture semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Agriculture?",
+      "Lacagta semester-ka Agriculture waa imisa?",
+      "How much is the Agriculture semester fee?",
+      "How much does Agriculture cost per semester?",
+      "What is the tuition fee for Agriculture?"
+    ],
+    "questions_so": [
+      "Agriculture semester-kiisu waa imisa?",
+      "Immisa ayaa laga bixiyaa Agriculture?",
+      "Lacagta semester-ka Agriculture waa imisa?"
+    ],
+    "questions_en": [
+      "How much is the Agriculture semester fee?",
+      "How much does Agriculture cost per semester?",
+      "What is the tuition fee for Agriculture?"
+    ],
+    "so": "Haddii aad dhigato Agriculture, lacagta semester-kaagu waa $80.",
+    "en": "If you are studying Agriculture, your semester fee is $80.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_7"
+  },
+  {
+    "questions": [
+      "Lacagta Application-ku waa imisa?",
+      "Codsiga jaamacadda lacag ma leeyahay?",
+      "Immisa ayaan ka bixinayaa Application-ka?",
+      "How much is the application fee?",
+      "Is there a fee to apply?",
+      "Do I need to pay for the application?"
+    ],
+    "questions_so": [
+      "Lacagta Application-ku waa imisa?",
+      "Codsiga jaamacadda lacag ma leeyahay?",
+      "Immisa ayaan ka bixinayaa Application-ka?"
+    ],
+    "questions_en": [
+      "How much is the application fee?",
+      "Is there a fee to apply?",
+      "Do I need to pay for the application?"
+    ],
+    "so": "Application Fee-gu waa bilaash. Wax lacag ah lagama qaadayo codsiga jaamacadda.",
+    "en": "The application fee is free. You do not need to pay anything for the application.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_8"
+  },
+  {
+    "questions": [
+      "Registration-ku waa imisa?",
+      "Lacagta diiwaangelintu waa imisa?",
+      "Immisa ayaan ka bixinayaa Registration-ka?",
+      "How much is the registration fee?",
+      "What is the registration fee?",
+      "How much do I pay for registration?"
+    ],
+    "questions_so": [
+      "Registration-ku waa imisa?",
+      "Lacagta diiwaangelintu waa imisa?",
+      "Immisa ayaan ka bixinayaa Registration-ka?"
+    ],
+    "questions_en": [
+      "How much is the registration fee?",
+      "What is the registration fee?",
+      "How much do I pay for registration?"
+    ],
+    "so": "Lacagta Registration-ku waa $20.",
+    "en": "The registration fee is $20.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_9"
+  },
+  {
+    "questions": [
+      "Lacagta imtixaanku waa imisa?",
+      "Imtixaanka lacag intee le'eg ayaa laga bixiyaa?",
+      "Immisa ayaan ka bixinayaa Exam-ka?",
+      "How much is the exam fee?",
+      "What is the examination fee?",
+      "How much do I pay for the exam?"
+    ],
+    "questions_so": [
+      "Lacagta imtixaanku waa imisa?",
+      "Imtixaanka lacag intee le'eg ayaa laga bixiyaa?",
+      "Immisa ayaan ka bixinayaa Exam-ka?"
+    ],
+    "questions_en": [
+      "How much is the exam fee?",
+      "What is the examination fee?",
+      "How much do I pay for the exam?"
+    ],
+    "so": "Lacagta imtixaanku waa $15.",
+    "en": "The examination fee is $15.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_10"
+  },
+  {
+    "questions": [
+      "Graduation-ku waa imisa?",
+      "Lacagta qalin-jabintu waa imisa?",
+      "Immisa ayaan ka bixinayaa Graduation-ka?",
+      "How much is the graduation fee?",
+      "What is the graduation fee?",
+      "How much do I pay for graduation?"
+    ],
+    "questions_so": [
+      "Graduation-ku waa imisa?",
+      "Lacagta qalin-jabintu waa imisa?",
+      "Immisa ayaan ka bixinayaa Graduation-ka?"
+    ],
+    "questions_en": [
+      "How much is the graduation fee?",
+      "What is the graduation fee?",
+      "How much do I pay for graduation?"
+    ],
+    "so": "Lacagta Graduation-ku waa $250.",
+    "en": "The graduation fee is $250.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_11"
+  },
+  {
+    "questions": [
+      "Transcript-ku waa imisa?",
+      "Lacagta Transcript-ka waa imisa?",
+      "Immisa ayaan ka bixinayaa Transcript-ka?",
+      "How much is the transcript fee?",
+      "What is the cost of getting a transcript?",
+      "How much do I pay for my transcript?"
+    ],
+    "questions_so": [
+      "Transcript-ku waa imisa?",
+      "Lacagta Transcript-ka waa imisa?",
+      "Immisa ayaan ka bixinayaa Transcript-ka?"
+    ],
+    "questions_en": [
+      "How much is the transcript fee?",
+      "What is the cost of getting a transcript?",
+      "How much do I pay for my transcript?"
+    ],
+    "so": "Lacagta Transcript-ku waa $7.",
+    "en": "The transcript fee is $7.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_12"
+  },
+  {
+    "questions": [
+      "Haddii kaarkayga ardaygu iga lumo, lacag intee le'eg ayaan bixinayaa?",
+      "ID cusub waa imisa?",
+      "Lacagta beddelka Student ID-ga waa imisa?",
+      "How much is a replacement student ID card?",
+      "What does a new student ID card cost?",
+      "How much do I pay if I lose my student ID?"
+    ],
+    "questions_so": [
+      "Haddii kaarkayga ardaygu iga lumo, lacag intee le'eg ayaan bixinayaa?",
+      "ID cusub waa imisa?",
+      "Lacagta beddelka Student ID-ga waa imisa?"
+    ],
+    "questions_en": [
+      "How much is a replacement student ID card?",
+      "What does a new student ID card cost?",
+      "How much do I pay if I lose my student ID?"
+    ],
+    "so": "Haddii aad u baahan tahay kaar arday oo cusub, lacagta beddelkiisu waa $10.",
+    "en": "If you need a replacement student ID card, the fee is $10.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_13"
+  },
+  {
+    "questions": [
+      "Lacagaha kale ee jaamacadda waa maxay?",
+      "Fees kale ma jiraan?",
+      "Waxaan rabaa inaan ogaado khidmadaha kale.",
+      "What are the other university fees?",
+      "Are there any other fees?",
+      "Can you tell me about the additional fees?"
+    ],
+    "questions_so": [
+      "Lacagaha kale ee jaamacadda waa maxay?",
+      "Fees kale ma jiraan?",
+      "Waxaan rabaa inaan ogaado khidmadaha kale."
+    ],
+    "questions_en": [
+      "What are the other university fees?",
+      "Are there any other fees?",
+      "Can you tell me about the additional fees?"
+    ],
+    "so": "Haa, waan kaa caawin karaa. Lacagtee ayaad rabtaa inaad ogaato: Application Fee, Registration Fee, Exam Fee, Graduation Fee, Transcript Fee mise Replacement Student ID Card?",
+    "en": "Of course, I can help. Which fee would you like to know about: Application Fee, Registration Fee, Exam Fee, Graduation Fee, Transcript Fee, or Replacement Student ID Card?",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_14"
+  },
+  {
+    "questions": [
+      "Sideen u bixiyaa lacagta jaamacadda?",
+      "Habkee ayaan lacagta ku diri karaa?",
+      "Xaggee ayaan ka bixin karaa Fees-ka?",
+      "How can I pay my university fees?",
+      "What payment methods can I use?",
+      "How do I make a payment?"
+    ],
+    "questions_so": [
+      "Sideen u bixiyaa lacagta jaamacadda?",
+      "Habkee ayaan lacagta ku diri karaa?",
+      "Xaggee ayaan ka bixin karaa Fees-ka?"
+    ],
+    "questions_en": [
+      "How can I pay my university fees?",
+      "What payment methods can I use?",
+      "How do I make a payment?"
+    ],
+    "so": "Waxaad lacagta jaamacadda ku bixin kartaa adigoo adeegsanaya short code-ka *270*lacagta#. Waxa kale oo aad isticmaali kartaa xisaabaadkan:\nAmal Bank: 220101936077\nSalaam Bank: 80553849\nE-Dahab: 97930",
+    "en": "You can pay your university fees using the short code *270*amount#. You can also use the following accounts:\nAmal Bank: 220101936077\nSalaam Bank: 80553849\nE-Dahab: 97930",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_15"
+  },
+  {
+    "questions": [
+      "Goorma ayaan lacagta bixinayaa?",
+      "Waa maxay waqtiga ugu dambeeya ee Payment-ka?",
+      "Imisa maalmood ka hor imtixaanka ayaan lacagta bixiyaa?",
+      "When should I pay my fees?",
+      "What is the payment deadline?",
+      "How many days before the exam should I pay?"
+    ],
+    "questions_so": [
+      "Goorma ayaan lacagta bixinayaa?",
+      "Waa maxay waqtiga ugu dambeeya ee Payment-ka?",
+      "Imisa maalmood ka hor imtixaanka ayaan lacagta bixiyaa?"
+    ],
+    "questions_en": [
+      "When should I pay my fees?",
+      "What is the payment deadline?",
+      "How many days before the exam should I pay?"
+    ],
+    "so": "Waa inaad lacagta bixisaa ugu dambayn 10 maalmood ka hor imtixaanka.",
+    "en": "You must pay your fees no later than 10 days before the examination.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_16"
+  },
+  {
+    "questions": [
+      "Lacagta qaybo ma u bixin karaa?",
+      "Ma bixin karaa 75% marka hore?",
+      "Payment-ka ma kala qaybin karaa?",
+      "Can I pay my fees in installments?",
+      "Can I pay 75% first?",
+      "Is it possible to split my payment?"
+    ],
+    "questions_so": [
+      "Lacagta qaybo ma u bixin karaa?",
+      "Ma bixin karaa 75% marka hore?",
+      "Payment-ka ma kala qaybin karaa?"
+    ],
+    "questions_en": [
+      "Can I pay my fees in installments?",
+      "Can I pay 75% first?",
+      "Is it possible to split my payment?"
+    ],
+    "so": "Haa, waxaad marka hore bixin kartaa 75% lacagta. Inta kuu hartayna waa inaad bixisaa ka hor ama ugu dambayn imtixaanka kama dambaysta ah.",
+    "en": "Yes, you can pay 75% of the fee first. The remaining balance must be paid before or by the final examination.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_17"
+  },
+  {
+    "questions": [
+      "Haddii aan lacagta soo daahiyo maxaa dhacaya?",
+      "Payment-ka haddii uu iga daaho dhib ma leeyahay?",
+      "Ma geli karaa imtixaanka haddii aan lacagta dib u dhigo?",
+      "What happens if I pay late?",
+      "Will late payment cause a problem?",
+      "Can I sit the exam if my payment is late?"
+    ],
+    "questions_so": [
+      "Haddii aan lacagta soo daahiyo maxaa dhacaya?",
+      "Payment-ka haddii uu iga daaho dhib ma leeyahay?",
+      "Ma geli karaa imtixaanka haddii aan lacagta dib u dhigo?"
+    ],
+    "questions_en": [
+      "What happens if I pay late?",
+      "Will late payment cause a problem?",
+      "Can I sit the exam if my payment is late?"
+    ],
+    "so": "Haddii lacagtaadu soo daahdo, waxaa dhici karta inaan laguu oggolaan inaad imtixaanka gasho. Sidaas darteed, waxaa muhiim ah inaad waqtigeeda bixiso.",
+    "en": "If your payment is late, you may not be allowed to sit the examination. Therefore, it is important to pay your fees on time.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_18"
+  },
+  {
+    "questions": [
+      "Rasiid ma helayaa marka aan lacagta bixiyo?",
+      "Sideen ku caddaynayaa inaan lacagta bixiyay?",
+      "Voucher ma la i siinayaa?",
+      "Will I get a receipt after making a payment?",
+      "How can I prove that I have paid?",
+      "Will I receive a payment voucher?"
+    ],
+    "questions_so": [
+      "Rasiid ma helayaa marka aan lacagta bixiyo?",
+      "Sideen ku caddaynayaa inaan lacagta bixiyay?",
+      "Voucher ma la i siinayaa?"
+    ],
+    "questions_en": [
+      "Will I get a receipt after making a payment?",
+      "How can I prove that I have paid?",
+      "Will I receive a payment voucher?"
+    ],
+    "so": "Haa, marka aad lacagta bixiso waxaad helaysaa rasiid ama voucher caddeynaya lacag-bixintaada. Fadlan hayso rasiidkaaga.",
+    "en": "Yes, after making a payment, you will receive a receipt or voucher as proof of payment. Please keep your receipt.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_19"
+  },
+  {
+    "questions": [
+      "Haddii lacag iga dhiman tahay imtixaanka ma geli karaa?",
+      "Ma geli karaa Exam-ka anigoo aan Fees-ka dhammeystirin?",
+      "Lacagta oo dhan ma khasab baa inaan bixiyo ka hor imtixaanka?",
+      "Can I sit the exam if I still owe fees?",
+      "Can I take the exam without paying the full amount?",
+      "Must I clear my fees before the examination?"
+    ],
+    "questions_so": [
+      "Haddii lacag iga dhiman tahay imtixaanka ma geli karaa?",
+      "Ma geli karaa Exam-ka anigoo aan Fees-ka dhammeystirin?",
+      "Lacagta oo dhan ma khasab baa inaan bixiyo ka hor imtixaanka?"
+    ],
+    "questions_en": [
+      "Can I sit the exam if I still owe fees?",
+      "Can I take the exam without paying the full amount?",
+      "Must I clear my fees before the examination?"
+    ],
+    "so": "Maya, waa inaad dhammeystirtaa lacagaha lagugu leeyahay si aad imtixaanka u gasho.",
+    "en": "No, you must clear your outstanding fees before you can sit the examination.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_20"
+  },
+  {
+    "questions": [
+      "Sideen ku ogaan karaa lacagta iga hartay?",
+      "Balance-kayga xaggee ka hubiyaa?",
+      "App-ka jaamacadda ma ka arki karaa lacagta iga dhiman?",
+      "How can I check my remaining balance?",
+      "Where can I see my outstanding fees?",
+      "Can I check my balance through the university app?"
+    ],
+    "questions_so": [
+      "Sideen ku ogaan karaa lacagta iga hartay?",
+      "Balance-kayga xaggee ka hubiyaa?",
+      "App-ka jaamacadda ma ka arki karaa lacagta iga dhiman?"
+    ],
+    "questions_en": [
+      "How can I check my remaining balance?",
+      "Where can I see my outstanding fees?",
+      "Can I check my balance through the university app?"
+    ],
+    "so": "Waxaad lacagta kaa hartay ka hubin kartaa App-ka jaamacadda. Halkaas ayaad ka arki kartaa Balance-kaaga.",
+    "en": "You can check your outstanding balance through the university app. You can view your remaining fees there.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_21"
+  },
+  {
+    "questions": [
+      "Haddii aan jaamacadda ka baxo lacag ma la ii soo celinayaa?",
+      "Lacagtii aan bixiyay ma soo ceshan karaa haddii aan jaamacadda ka tago?",
+      "Refund ma helayaa haddii aan Withdraw sameeyo?",
+      "Can I get a refund if I withdraw from the university?",
+      "Will my payment be returned if I leave the university?",
+      "Am I eligible for a refund if I withdraw?"
+    ],
+    "questions_so": [
+      "Haddii aan jaamacadda ka baxo lacag ma la ii soo celinayaa?",
+      "Lacagtii aan bixiyay ma soo ceshan karaa haddii aan jaamacadda ka tago?",
+      "Refund ma helayaa haddii aan Withdraw sameeyo?"
+    ],
+    "questions_en": [
+      "Can I get a refund if I withdraw from the university?",
+      "Will my payment be returned if I leave the university?",
+      "Am I eligible for a refund if I withdraw?"
+    ],
+    "so": "Haa, haddii aad jaamacadda ka baxdo, lacagta waa laguu soo celinayaa.",
+    "en": "Yes. If you withdraw from the university, your payment will be refunded.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_22"
+  },
+  {
+    "questions": [
+      "Sideen Scholarship ku heli karaa?",
+      "Yaa codsan kara Scholarship?",
+      "Aniga ama waalidkay ma codsan karnaa Scholarship?",
+      "How can I apply for a scholarship?",
+      "Who can apply for a scholarship?",
+      "Can I or my parent apply for a scholarship?"
+    ],
+    "questions_so": [
+      "Sideen Scholarship ku heli karaa?",
+      "Yaa codsan kara Scholarship?",
+      "Aniga ama waalidkay ma codsan karnaa Scholarship?"
+    ],
+    "questions_en": [
+      "How can I apply for a scholarship?",
+      "Who can apply for a scholarship?",
+      "Can I or my parent apply for a scholarship?"
+    ],
+    "so": "Waxaad Scholarship-ka ku codsan kartaa waddada dugsiga, ama adiga iyo waalidkaa waxaad si toos ah u gudbin kartaan codsiga.",
+    "en": "You can apply for a scholarship through your school, or you or your parent can apply directly.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_23"
+  },
+  {
+    "questions": [
+      "Yaa Discount heli kara?",
+      "Ardayda walaalaha ah ee jaamacadda wada dhigata Discount ma helaan?",
+      "Ardayga dhibcaha fiican keena Discount ma helayaa?",
+      "Who is eligible for a discount?",
+      "Do siblings studying at the university receive discounts?",
+      "Can high-performing students get a discount?"
+    ],
+    "questions_so": [
+      "Yaa Discount heli kara?",
+      "Ardayda walaalaha ah ee jaamacadda wada dhigata Discount ma helaan?",
+      "Ardayga dhibcaha fiican keena Discount ma helayaa?"
+    ],
+    "questions_en": [
+      "Who is eligible for a discount?",
+      "Do siblings studying at the university receive discounts?",
+      "Can high-performing students get a discount?"
+    ],
+    "so": "Ardayda walaalaha ah ee jaamacadda wada dhigata iyo ardayda waxbarashada ku fiican waxay heli karaan Discount.",
+    "en": "Discounts are available for siblings studying at the university and for high-performing students.",
+    "source": "CITYCOT_Finance.docx",
+    "id": "citycot_finance_24"
+  },
+  {
+    "questions":
+     [
+      "waxan raba inan isdiiwangaliyo ",
+      "Waxaan rabaa inaan Citycot iska diiwaangeliyo. Maxaa la iga rabaa?",
+      "Maxay yihiin shuruudaha gelitaanka jaamacadda?",
+      "I want to apply to Citycot. What do I need?",
+      "What are the admission requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan Citycot iska diiwaangeliyo. Maxaa la iga rabaa?",
+      "Maxay yihiin shuruudaha gelitaanka jaamacadda?"
+    ],
+    "questions_en": [
+      "I want to apply to Citycot. What do I need?",
+      "What are the admission requirements?"
+    ],
+    "so": "Shuruudaha lagaa rabo si aad Citycot University u gasho waa:\n• Waa inaad dhammaysatay dugsiga sare oo aad haysataa shahaadada dugsiga sare oo ay bixisay Wasaaradda Waxbarashada, Dhaqanka iyo Tacliinta Sare.\n• Waa inaad ku gudubtay imtixaanka shahaadiga ah ee dugsiga sare.\n• Waa inaad ku guulaysatay Imtixaanka Gelitaanka Jaamacadaha Qaranka Puntland ama imtixaanka gelitaanka gudaha ee Citycot University.\n• Waa inaad ugu yaraan 17 sano jir tahay marka lagu aqbalayo.\n• Waa inaad keentaa 2 sawir oo passport-size ah iyo shahaadada dhalashada.\n• Khidmadda Admission/Registration-ku waa $20, waxaana la bixiyaa hal mar.",
+    "en": "To join Citycot University, you must:\n• Finish secondary school and have a Secondary School Leaving Certificate issued by the Ministry of Education, Culture and Higher Education.\n• Pass the secondary school certificate examination.\n• Pass either the Puntland National University Entrance Exam or Citycot University's own entrance assessment.\n• Be at least 17 years old when you are admitted.\n• Bring two passport-size photos and your birth certificate.\n• Pay the one-time Admission/Registration fee of $20.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_1"
+  },
+  {
+    "questions": [
+      "Dukumentiyo noocee ah ayaan u baahanahay marka aan Admission codsanayo?",
+      "Maxaan soo qaataa marka aan isdiiwaangelinayo?",
+      "What documents do I need to apply?",
+      "What should I bring when I register?"
+    ],
+    "questions_so": [
+      "Dukumentiyo noocee ah ayaan u baahanahay marka aan Admission codsanayo?",
+      "Maxaan soo qaataa marka aan isdiiwaangelinayo?"
+    ],
+    "questions_en": [
+      "What documents do I need to apply?",
+      "What should I bring when I register?"
+    ],
+    "so": "Marka aad Admission codsanayso, waxaad u baahan tahay:\n• Shahaadada dugsiga sare oo asal ah iyo transcript-ka (natiijooyinka).\n• Kaarka Aqoonsiga Qaranka ama baasaboor.\n• Laba sawir oo passport-size ah.\n• Shahaadada dhalashada.\nHaddii aad jaamacad kale ka imanayso, keen transcript-yada jaamacaddii hore iyo dukumentiyada wareejinta. Jaamacaddu waxay kaa codsan kartaa dukumentiyada asalka ah ama nuqullo la xaqiijiyay.",
+    "en": "When you apply, you need:\n• Your original secondary school certificate and transcript.\n• Your National ID card or passport.\n• Two passport-size photos.\n• Your birth certificate.\nIf you are transferring from another university, also bring your previous university transcripts and transfer documents. The university may ask for original documents or certified copies.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_2"
+  },
+  {
+    "questions": [
+      "Sideen u codsan karaa Admission-ka Citycot?",
+      "Online ma iska diiwaangelin karaa mise xafiiska ayaan imanayaa?",
+      "How can I apply to Citycot?",
+      "Can I apply online, or do I need to visit the office?"
+    ],
+    "questions_so": [
+      "Sideen u codsan karaa Admission-ka Citycot?",
+      "Online ma iska diiwaangelin karaa mise xafiiska ayaan imanayaa?"
+    ],
+    "questions_en": [
+      "How can I apply to Citycot?",
+      "Can I apply online, or do I need to visit the office?"
+    ],
+    "so": "Waxaad codsan kartaa laba hab:\n• **Xafiiska:** Tag Xafiiska Admission-ka / Registrar-ka ee Nakhiil, Dabaqa 2aad – City Campus. Halkaas ka buuxi foomka codsiga, dukumentiyadaadana la tag.\n• **Online:** Booqo website-ka jaamacadda, dooro qaybta Admission, kadibna buuxi Application Form-ka.",
+    "en": "You can apply in two ways:\n• **At the office:** Visit the Admission / Registrar Office at Nakhiil, 2nd Floor – City Campus. Fill in the application form and bring your documents.\n• **Online:** Visit the university website, open the Admission section, and fill in the application form.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_3"
+  },
+  {
+    "questions": [
+      "Goorma ayuu furmay Admission-ka, goormase la xirayaa?",
+      "Goorma ayay ku egtahay diiwaangelinta ardayda cusub?",
+      "When did admission open, and when does it close?",
+      "What is the deadline to apply?"
+    ],
+    "questions_so": [
+      "Goorma ayuu furmay Admission-ka, goormase la xirayaa?",
+      "Goorma ayay ku egtahay diiwaangelinta ardayda cusub?"
+    ],
+    "questions_en": [
+      "When did admission open, and when does it close?",
+      "What is the deadline to apply?"
+    ],
+    "so": "Admission-ka sannad-dugsiyeedka 2026/2027 wuxuu furmay 1 September 2026, wuxuuna xirmayaa 15 November 2026.",
+    "en": "Admission for the 2026/2027 academic year opened on 1 September 2026 and closes on 15 November 2026.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_4"
+  },
+  {
+    "questions": [
+      "Goorma ayuu bilaabanayaa intake-ka xiga?",
+      "Haddii aan hadda codsan waayo, goorma ayaan mar kale codsan karaa?",
+      "When will the next intake start?",
+      "If I do not apply now, when can I apply next?"
+    ],
+    "questions_so": [
+      "Goorma ayuu bilaabanayaa intake-ka xiga?",
+      "Haddii aan hadda codsan waayo, goorma ayaan mar kale codsan karaa?"
+    ],
+    "questions_en": [
+      "When will the next intake start?",
+      "If I do not apply now, when can I apply next?"
+    ],
+    "so": "Intake-ka xiga ee caadiga ah wuxuu bilaabanayaa September 2027. Sannad-dugsiyeedka jaamacaddu wuxuu socdaa September ilaa May, wuxuuna ka kooban yahay laba semester.",
+    "en": "The next regular intake is expected to start in September 2027. The academic year runs from September to May and has two semesters.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_5"
+  },
+  {
+    "questions": [
+      "Citycot ma leedahay imtixaan gelitaan?",
+      "Haddii aan doonayo inaan jaamacadda galo, imtixaan ma galayaa?",
+      "Does Citycot have an entrance exam?",
+      "Do I need to take an exam to join the university?"
+    ],
+    "questions_so": [
+      "Citycot ma leedahay imtixaan gelitaan?",
+      "Haddii aan doonayo inaan jaamacadda galo, imtixaan ma galayaa?"
+    ],
+    "questions_en": [
+      "Does Citycot have an entrance exam?",
+      "Do I need to take an exam to join the university?"
+    ],
+    "so": "Haa. Waxaa lagaa rabaa inaad ku guulaysato imtixaanka gelitaanka gudaha ee Citycot University (Internal Admission Assessment). Haddii aad ku gudubto, isla markiiba la xiriir Xafiiska Arrimaha Ardayda iyo Dean-ka kulliyaddaada.",
+    "en": "Yes. You must pass Citycot University's Internal Admission Assessment. If you pass the exam, contact the Student Affairs Office and the Dean of your faculty immediately.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_6"
+  },
+  {
+    "questions": [
+      "Grade intee le’eg ayaan u baahanahay si aan jaamacadda u galo?",
+      "Ma jiraa darajo ugu yar oo la iga rabo?",
+      "What grade do I need to enter the university?",
+      "Is there a minimum result I must have?"
+    ],
+    "questions_so": [
+      "Grade intee le’eg ayaan u baahanahay si aan jaamacadda u galo?",
+      "Ma jiraa darajo ugu yar oo la iga rabo?"
+    ],
+    "questions_en": [
+      "What grade do I need to enter the university?",
+      "Is there a minimum result I must have?"
+    ],
+    "so": "Guud ahaan, waxaa lagaa rabaa inaad ku gudubtay imtixaanka shahaadiga ah ee dugsiga sare. Barnaamijyada qaarkood waxay leeyihiin shuruudo maaddooyin iyo grade-yo gaar ah.",
+    "en": "In general, you must have passed the secondary school certificate examination. Some programmes also have their own subject and grade requirements.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_7"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan barto Nursing. Maxaa la iga rabaa?",
+      "Waa maxay shuruudaha Nursing-ka?",
+      "I want to study Nursing. What do I need?",
+      "What are the entry requirements for Nursing?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan barto Nursing. Maxaa la iga rabaa?",
+      "Waa maxay shuruudaha Nursing-ka?"
+    ],
+    "questions_en": [
+      "I want to study Nursing. What do I need?",
+      "What are the entry requirements for Nursing?"
+    ],
+    "so": "Haddii aad rabto inaad barato Nursing, waxaa lagaa rabaa Biology C, Chemistry C iyo English C.",
+    "en": "To study Nursing, you need Biology C, Chemistry C, and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_8"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan barto Midwifery. Maxaa la iga rabaa?",
+      "I want to study Midwifery. What grades do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan barto Midwifery. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Midwifery. What grades do I need?"
+    ],
+    "so": "Haddii aad rabto inaad barato Midwifery, waxaa lagaa rabaa Biology C, Chemistry C iyo English C.",
+    "en": "To study Midwifery, you need Biology C, Chemistry C, and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_9"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Clinical Officer. Maadooyinkee la iga rabaa?",
+      "I want to study Clinical Officer. Which subjects do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Clinical Officer. Maadooyinkee la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Clinical Officer. Which subjects do I need?"
+    ],
+    "so": "Haddii aad rabto Clinical Officer, waxaa lagaa rabaa Biology C, Chemistry C iyo Physics ama Math C.",
+    "en": "To study Clinical Officer, you need Biology C, Chemistry C, and Physics or Math C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_10"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Medical Lab. Maxaa grade ah oo la iga rabaa?",
+      "I want to study Medical Laboratory. What grades do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Medical Lab. Maxaa grade ah oo la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Medical Laboratory. What grades do I need?"
+    ],
+    "so": "Haddii aad rabto Medical Lab, waxaa lagaa rabaa Biology C, Chemistry C iyo Physics ama Math C.",
+    "en": "To study Medical Laboratory, you need Biology C, Chemistry C, and Physics or Math C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_11"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan barto Pharmacy. Maxaa la iga rabaa?",
+      "I want to study Pharmacy. What are the entry requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan barto Pharmacy. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Pharmacy. What are the entry requirements?"
+    ],
+    "so": "Haddii aad rabto Pharmacy, waxaa lagaa rabaa Chemistry C+, Biology C iyo Physics ama Math C.",
+    "en": "To study Pharmacy, you need Chemistry C+, Biology C, and Physics or Math C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_12"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan barto Nutrition. Shuruudaha waa maxay?",
+      "I want to study Nutrition. What grades do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan barto Nutrition. Shuruudaha waa maxay?"
+    ],
+    "questions_en": [
+      "I want to study Nutrition. What grades do I need?"
+    ],
+    "so": "Haddii aad rabto Nutrition, waxaa lagaa rabaa Biology C, Chemistry C iyo English ama Math C.",
+    "en": "To study Nutrition, you need Biology C, Chemistry C, and English or Math C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_13"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Public Health. Maxaa la iga rabaa?",
+      "I want to study Public Health. What do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Public Health. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Public Health. What do I need?"
+    ],
+    "so": "Haddii aad rabto Public Health, waxaa lagaa rabaa Biology C iyo English C.",
+    "en": "To study Public Health, you need Biology C and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_14"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Computer Science ama Software Engineering. Maxaa la iga rabaa?",
+      "I want to study Computer Science or Software Engineering. What grades do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Computer Science ama Software Engineering. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Computer Science or Software Engineering. What grades do I need?"
+    ],
+    "so": "Haddii aad rabto Computer Science ama Software Engineering, waxaa lagaa rabaa Math B iyo English C. Physics C waa lagu talinayaa.",
+    "en": "To study Computer Science or Software Engineering, you need Math B and English C. Physics C is recommended.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_15"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa IT. Shuruudaha gelitaanku waa maxay?",
+      "I want to study Information Technology. What are the entry requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa IT. Shuruudaha gelitaanku waa maxay?"
+    ],
+    "questions_en": [
+      "I want to study Information Technology. What are the entry requirements?"
+    ],
+    "so": "Haddii aad rabto IT, waxaa lagaa rabaa Math B iyo English C.",
+    "en": "To study Information Technology, you need Math B and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_16"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Telecommunication Engineering. Maxaa la iga rabaa?",
+      "I want to study Telecommunication Engineering. What grades do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Telecommunication Engineering. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Telecommunication Engineering. What grades do I need?"
+    ],
+    "so": "Haddii aad rabto Telecommunication Engineering, waxaa lagaa rabaa Math B, Physics B iyo English C.",
+    "en": "To study Telecommunication Engineering, you need Math B, Physics B, and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_17"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Marine Science. Maadooyinkee ayaan u baahanahay?",
+      "I want to study Marine Science. Which subjects do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Marine Science. Maadooyinkee ayaan u baahanahay?"
+    ],
+    "questions_en": [
+      "I want to study Marine Science. Which subjects do I need?"
+    ],
+    "so": "Haddii aad rabto Marine Science, waxaa lagaa rabaa Biology C, Chemistry C iyo Math ama Physics C.",
+    "en": "To study Marine Science, you need Biology C, Chemistry C, and Math or Physics C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_18"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Agriculture. Maxaa la iga rabaa?",
+      "I want to study Agriculture. What are the entry requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Agriculture. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Agriculture. What are the entry requirements?"
+    ],
+    "so": "Haddii aad rabto Agriculture, waxaa lagaa rabaa Biology C, Chemistry ama Agriculture C, iyo Math C.",
+    "en": "To study Agriculture, you need Biology C, Chemistry or Agriculture C, and Math C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_19"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Business Administration. Maxaa grade ah oo la iga rabaa?",
+      "I want to study Business Administration. What grades do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Business Administration. Maxaa grade ah oo la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Business Administration. What grades do I need?"
+    ],
+    "so": "Haddii aad rabto Business Administration, waxaa lagaa rabaa Math C iyo English C.",
+    "en": "To study Business Administration, you need Math C and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_20"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Banking and Finance. Maxaa la iga rabaa?",
+      "I want to study Banking and Finance. What are the entry requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Banking and Finance. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Banking and Finance. What are the entry requirements?"
+    ],
+    "so": "Haddii aad rabto Banking & Finance, waxaa lagaa rabaa Math C iyo English C.",
+    "en": "To study Banking and Finance, you need Math C and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_21"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Islamic Banking. Shuruudaha gelitaanku waa maxay?",
+      "I want to study Islamic Banking. What grades do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Islamic Banking. Shuruudaha gelitaanku waa maxay?"
+    ],
+    "questions_en": [
+      "I want to study Islamic Banking. What grades do I need?"
+    ],
+    "so": "Haddii aad rabto Islamic Banking, waxaa lagaa rabaa Math C iyo English C. Waxaa sidoo kale lagu talinayaa inaad leedahay aqoon aasaasi ah oo diinta Islaamka ah.",
+    "en": "To study Islamic Banking, you need Math C and English C. Basic knowledge of Islam is also recommended.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_22"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Procurement. Maxaa la iga rabaa?",
+      "I want to study Procurement. What are the entry requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Procurement. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Procurement. What are the entry requirements?"
+    ],
+    "so": "Haddii aad rabto Procurement, waxaa lagaa rabaa Math C iyo English C.",
+    "en": "To study Procurement, you need Math C and English C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_23"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa HRM. Maxaa maadooyin ah oo la iga rabaa?",
+      "I want to study Human Resource Management. Which subjects do I need?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa HRM. Maxaa maadooyin ah oo la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Human Resource Management. Which subjects do I need?"
+    ],
+    "so": "Haddii aad rabto HRM, waxaa lagaa rabaa English C iyo Math ama Commerce C.",
+    "en": "To study Human Resource Management, you need English C and Math or Commerce C.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_24"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Social Work. Maxaa la iga rabaa?",
+      "I want to study Social Work. What are the entry requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Social Work. Maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Social Work. What are the entry requirements?"
+    ],
+    "so": "Haddii aad rabto Social Work, waxaa lagaa rabaa English C iyo mid ka mid ah maaddooyinkan: Geography, History, Somali ama Economics C. Shuruudda maaddada labaad waxay ku xiran tahay barnaamijka.",
+    "en": "To study Social Work, you need English C and one of these subjects: Geography, History, Somali, or Economics C. The second subject depends on the programme.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_25"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa Sharia. Maxaa shuruudo ah oo la iga rabaa?",
+      "I want to study Sharia. What are the entry requirements?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa Sharia. Maxaa shuruudo ah oo la iga rabaa?"
+    ],
+    "questions_en": [
+      "I want to study Sharia. What are the entry requirements?"
+    ],
+    "so": "Haddii aad rabto Sharia, waxaa lagaa rabaa English C. Arabic C waa lagu talinayaa. Waxaa sidoo kale lagaa rabaa aqoon xooggan oo diinta Islaamka iyo Qur’aanka ah.",
+    "en": "To study Sharia, you need English C. Arabic C is recommended. You should also have strong knowledge of Islam and the Qur’an.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_26"
+  },
+  {
+    "questions": [
+      "Waxaan jaamacad kale ka imaanayaa. Citycot ma i aqbalaysaa?",
+      "Ma la ii wareejin karaa maaddooyinkii aan hore u qaatay?",
+      "I am coming from another university. Can I transfer to Citycot?",
+      "Can my previous courses be accepted?"
+    ],
+    "questions_so": [
+      "Waxaan jaamacad kale ka imaanayaa. Citycot ma i aqbalaysaa?",
+      "Ma la ii wareejin karaa maaddooyinkii aan hore u qaatay?"
+    ],
+    "questions_en": [
+      "I am coming from another university. Can I transfer to Citycot?",
+      "Can my previous courses be accepted?"
+    ],
+    "so": "Haa, waxaad codsan kartaa inaad ka soo wareegto jaamacad kale oo la aqoonsan yahay. Waxaa lagaa rabaa:\n• Buuxi External Transfer Application – Form-06.\n• Keen transcript-yada rasmiga ah, kaarka aqoonsiga jaamacaddii hore, iyo caddayn muujinaysa inaad xaalad waxbarasho oo wanaagsan ku jirtay (haddii loo baahdo).\n• Jaamacaddaadii hore iyo aqoonsigaaga waa la xaqiijinayaa.\n• Kulliyaddu waxay qiimaynaysaa maaddooyinka aad rabto in laguu wareejiyo iyadoo la adeegsanayo Credit Transfer Assessment – Form-07.\n• Kadib waxaa xigi doona talo-bixinta Dean-ka, dib-u-eegista Registrar-ka, habraaca Wasaaradda/HEMIS, go’aanka Admission-ka iyo diiwaangelinta.\nMuddada la soo jeediyay waa 5 maalmood oo shaqo kadib marka faylkaagu dhammaystirmo. Dib-u-dhaca Wasaaradda kuma jiro muddadaas.",
+    "en": "Yes. You can apply to transfer from another recognised university. You need to:\n• Complete the External Transfer Application – Form-06.\n• Bring official transcripts, your previous university ID, and proof of good academic standing (if required).\n• Your identity and previous university will be checked.\n• The faculty will review the courses you want to transfer using the Credit Transfer Assessment – Form-07.\n• The process then goes through the Dean, Registrar, Ministry/HEMIS process, admission decision, and enrolment.\nThe proposed processing time is 5 working days after your file is complete. Delays caused by the Ministry are not included.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_27"
+  },
+  {
+    "questions": [
+      "Citycot ma bixisaa Master’s?",
+      "Ma ka sii wadan karaa Master-ka Citycot haddii aan haysto Bachelor’s?",
+      "Does Citycot offer Master's programmes?",
+      "Can I study for a Master's degree at Citycot?"
+    ],
+    "questions_so": [
+      "Citycot ma bixisaa Master’s?",
+      "Ma ka sii wadan karaa Master-ka Citycot haddii aan haysto Bachelor’s?"
+    ],
+    "questions_en": [
+      "Does Citycot offer Master's programmes?",
+      "Can I study for a Master's degree at Citycot?"
+    ],
+    "so": "Macluumaadka Admission-ka ee 2026/2027 wuxuu taxayaa barnaamijyada Bachelor’s oo keliya. Barnaamijyada liiska ku jira waa 4 sano (8 semester). Macluumaadkaas kuma jiraan xaqiijin ku saabsan barnaamijyada Master’s ama Postgraduate.",
+    "en": "The 2026/2027 admission information lists Bachelor's programmes only. The listed programmes take 4 years (8 semesters). It does not confirm whether Master's or postgraduate programmes are available.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_28"
+  },
+  {
+    "questions": [
+      "Sideen ku ogaan karaa in codsigayga la aqbalay?",
+      "Waxaan codsaday Admission. Sideen ku hubin karaa xaaladdiisa?",
+      "How can I know if my application has been accepted?",
+      "I have applied. How can I check my application status?"
+    ],
+    "questions_so": [
+      "Sideen ku ogaan karaa in codsigayga la aqbalay?",
+      "Waxaan codsaday Admission. Sideen ku hubin karaa xaaladdiisa?"
+    ],
+    "questions_en": [
+      "How can I know if my application has been accepted?",
+      "I have applied. How can I check my application status?"
+    ],
+    "so": "Marka aad codsato, waxaa lagu siinayaa Admission Card, codsigaagana waxaa la aqoonsanayaa 2 maalmood oo shaqo gudahood.\nXaaladda codsigaagu waxay noqon kartaa: Admitted (waa lagu aqbalay), Conditionally Admitted (shuruud ayaa lagugu aqbalay), Pending Verification (xaqiijin ayaa socota), Waitlisted (liiska sugitaanka), Not Admitted (lama aqbalin), Incomplete (dukumenti ayaa kaa maqan), ama Referred (guddi ayaa eegaya).\nGo’aanka rasmiga ah waxaa lagugu soo ogeysiinayaa warqad Admission oo qoraal ah. Si aad u hubiso xaaladda codsigaaga, la xiriir Xafiiska Admission-ka / Registrar-ka adigoo wata lambarka tixraaca.",
+    "en": "When you apply, you will receive an Admission Card. Your application will be acknowledged within 2 working days.\nYour application status may be: Admitted, Conditionally Admitted, Pending Verification, Waitlisted, Not Admitted, Incomplete, or Referred.\nYou will receive the final decision in an official admission letter. To check your application, contact the Admission / Registrar Office and provide your reference number.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_29"
+  },
+  {
+    "questions": [
+      "Imisa maalmood ayay qaadanaysaa in la ii soo jawaabo?",
+      "Goorma ayaan helayaa warqadda Admission-ka ama Student ID-ga?",
+      "How long will it take to get a reply?",
+      "When will I get my admission letter or student ID?"
+    ],
+    "questions_so": [
+      "Imisa maalmood ayay qaadanaysaa in la ii soo jawaabo?",
+      "Goorma ayaan helayaa warqadda Admission-ka ama Student ID-ga?"
+    ],
+    "questions_en": [
+      "How long will it take to get a reply?",
+      "When will I get my admission letter or student ID?"
+    ],
+    "so": "Marka codsigaagu dhammaystiran yahay, muddada adeeggu waa sidan:\n• Aqoonsiga codsiga: 2 maalmood oo shaqo.\n• Xaqiijinta dukumentiyada: 5 maalmood oo shaqo.\n• Go’aanka Admission-ka: 10 maalmood oo shaqo kadib marka codsigaagu dhammaystirmo.\n• Xaqiijinta enrolment-ka: 5 maalmood oo shaqo kadib marka lagu aqbalo.\n• Student ID: 3 maalmood oo shaqo kadib enrolment-ka.",
+    "en": "When your application is complete, the service time is:\n• Application acknowledgement: 2 working days.\n• Document checking: 5 working days.\n• Admission decision: 10 working days after your complete application.\n• Enrolment confirmation: 5 working days after acceptance.\n• Student ID: 3 working days after enrolment.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_30"
+  },
+  {
+    "questions": [
+      "Waxaan wax ku soo bartay waddan kale. Citycot ma iska diiwaangelin karaa?",
+      "Maxaa shuruudo ah oo laga rabaa ardayda caalamiga ah?",
+      "I studied in another country. Can I apply to Citycot?",
+      "What do international students need to apply?"
+    ],
+    "questions_so": [
+      "Waxaan wax ku soo bartay waddan kale. Citycot ma iska diiwaangelin karaa?",
+      "Maxaa shuruudo ah oo laga rabaa ardayda caalamiga ah?"
+    ],
+    "questions_en": [
+      "I studied in another country. Can I apply to Citycot?",
+      "What do international students need to apply?"
+    ],
+    "so": "Haa, waxaad codsan kartaa International Admission haddii shahaadadaadu ka timid meel ka baxsan nidaamka waxbarashada qaranka.\n• Shahaadadaada waxaa lagu qiimaynayaa habka isbarbardhigga (Equivalence), waxaana la xaqiijinayaa ka hor go’aanka.\n• Baasaboor ayaa loo aqbalaa aqoonsi ahaan.\n• Waxbarashadu waa Ingiriisi, waxaana laga yaabaa in lagaa qaado imtixaanka qiimaynta heerka Ingiriisiga (English Placement Test).\n• Waa inaad sidoo kale buuxisaa shuruudaha guud iyo kuwa barnaamijka aad dooranayso.",
+    "en": "Yes. You can apply through International Admission if your certificate is from outside the national education system.\n• Your certificate will be checked and compared with the local education system before a decision is made.\n• You can use your passport as identification.\n• Classes are taught in English. You may be asked to take an English Placement Test.\n• You must also meet the general requirements and the entry requirements for your chosen programme.",
+    "source": "Citycot_Admission_Bilingual_Chatbot_QA.docx",
+    "id": "citycot_admission_bilingual_chatbot_qa_31"
+  },
+  {
+    "questions": [
+      "Maktabaddu goorma ayay furantaa?",
+      "Saacadaha ay maktabaddu shaqayso waa imisa?",
+      "Ma iman karaa maktabadda galabtii?",
+      "Maktabaddu habeenkii ilaa imisa ayay furan tahay?",
+      "Jimicsiga iyo waxbarashada ma u imaan karaa maktabadda subaxdii?",
+      "What time does the library open?",
+      "What are the library's opening hours?",
+      "Can I visit the library in the afternoon?",
+      "Until what time is the library open in the evening?",
+      "Can I use the library in the morning?"
+    ],
+    "questions_so": [
+      "Maktabaddu goorma ayay furantaa?",
+      "Saacadaha ay maktabaddu shaqayso waa imisa?",
+      "Ma iman karaa maktabadda galabtii?",
+      "Maktabaddu habeenkii ilaa imisa ayay furan tahay?",
+      "Jimicsiga iyo waxbarashada ma u imaan karaa maktabadda subaxdii?"
+    ],
+    "questions_en": [
+      "What time does the library open?",
+      "What are the library's opening hours?",
+      "Can I visit the library in the afternoon?",
+      "Until what time is the library open in the evening?",
+      "Can I use the library in the morning?"
+    ],
+    "so": "Maktabaddu waxay kuu furan tahay laba waqti: subaxdii 7:00 AM ilaa 12:00 duhurnimo, galabtiina 4:00 PM ilaa 8:00 habeenimo. Waad iman kartaa mid ka mid ah waqtiyadaas.",
+    "en": "The library is open at two different times: from 7:00 AM to 12:00 PM in the morning, and from 4:00 PM to 8:00 PM in the evening. You can visit during either of these times.",
+    "source": "CITYCOT_Library.docx",
+    "id": "citycot_library_1"
+  },
+  {
+    "questions": [
+      "Sideen buug uga amaahan karaa maktabadda?",
+      "Maxaa la iga rabaa si aan buug u amaahdo?",
+      "Ma qaadan karaa buug aan guriga ku akhristo?",
+      "Haddii aan buug amaahdo, sidee ayaan u diiwaangelinayaa?",
+      "Aqoonsiga ardayga ma u baahanahay marka aan buug amaahanayo?",
+      "How can I borrow a book from the library?",
+      "What do I need to borrow a book?",
+      "Can I take a book home to read?",
+      "How do I register a borrowed book?",
+      "Do I need my student ID to borrow a book?"
+    ],
+    "questions_so": [
+      "Sideen buug uga amaahan karaa maktabadda?",
+      "Maxaa la iga rabaa si aan buug u amaahdo?",
+      "Ma qaadan karaa buug aan guriga ku akhristo?",
+      "Haddii aan buug amaahdo, sidee ayaan u diiwaangelinayaa?",
+      "Aqoonsiga ardayga ma u baahanahay marka aan buug amaahanayo?"
+    ],
+    "questions_en": [
+      "How can I borrow a book from the library?",
+      "What do I need to borrow a book?",
+      "Can I take a book home to read?",
+      "How do I register a borrowed book?",
+      "Do I need my student ID to borrow a book?"
+    ],
+    "so": "Si aad buug u amaahato, marka hore maktabadda imow oo dooro buugga aad rabto. Kadib la xiriir shaqaalaha maktabadda una sheeg inaad doonayso inaad buug amaahato, adigoo tusaya aqoonsigaaga. Shaqaaluhu waxay diiwaangelinayaan magacaaga iyo buugga aad qaadatay, waxayna kuu sheegayaan taariikhda aad soo celinayso.",
+    "en": "To borrow a book, first visit the library and choose the book you want. Then speak to the library staff and let them know you would like to borrow it. Show them your ID, and they will register your name and the book you have borrowed. They will also tell you the return date.",
+    "source": "CITYCOT_Library.docx",
+    "id": "citycot_library_2"
+  },
+  {
+    "questions": [
+      "Haddii aan buugga waqtigiisa ku soo celin waayo maxaa dhacaya?",
+      "Buugga haddii aan ka daahiyo soo celintiisa ganaax ma leeyahay?",
+      "Maxaa igu dhacaya haddii aan buugga soo celin waayo waqtigii la ii qabtay?",
+      "Ma saameyn ayuu ku yeelan karaa imtixaankayga haddii aan buugga daahiyo?",
+      "What happens if I return a book late?",
+      "Is there a fine for returning a book late?",
+      "What happens if I fail to return a book on time?",
+      "Can a late book return affect my exams?"
+    ],
+    "questions_so": [
+      "Haddii aan buugga waqtigiisa ku soo celin waayo maxaa dhacaya?",
+      "Buugga haddii aan ka daahiyo soo celintiisa ganaax ma leeyahay?",
+      "Maxaa igu dhacaya haddii aan buugga soo celin waayo waqtigii la ii qabtay?",
+      "Ma saameyn ayuu ku yeelan karaa imtixaankayga haddii aan buugga daahiyo?"
+    ],
+    "questions_en": [
+      "What happens if I return a book late?",
+      "Is there a fine for returning a book late?",
+      "What happens if I fail to return a book on time?",
+      "Can a late book return affect my exams?"
+    ],
+    "so": "Haa, haddii aad buugga ku soo celin weydo taariikhda laguu qabtay, waxaa dhici karta inaadan geli karin imtixaanka. Sidaas darteed, fadlan buugga ku soo celi waqtiga laguu sheegay.",
+    "en": "Yes. If you fail to return the book by the given date, you may not be allowed to sit for your examination. So, please make sure to return the book on time.",
+    "source": "CITYCOT_Library.docx",
+    "id": "citycot_library_3"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay maktabad online ah?",
+      "Ma ka heli karaa buugaag internet-ka?",
+      "Sideen ku geli karaa digital library-ga?",
+      "Ma ku akhrisan karaa buugaagta maktabadda taleefankayga?",
+      "Ma isticmaali karaa computer si aan u galo maktabadda online-ka?",
+      "Does the university have an online library?",
+      "Can I access books online?",
+      "How can I access the digital library?",
+      "Can I read library books on my phone?",
+      "Can I use a computer to access the online library?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay maktabad online ah?",
+      "Ma ka heli karaa buugaag internet-ka?",
+      "Sideen ku geli karaa digital library-ga?",
+      "Ma ku akhrisan karaa buugaagta maktabadda taleefankayga?",
+      "Ma isticmaali karaa computer si aan u galo maktabadda online-ka?"
+    ],
+    "questions_en": [
+      "Does the university have an online library?",
+      "Can I access books online?",
+      "How can I access the digital library?",
+      "Can I read library books on my phone?",
+      "Can I use a computer to access the online library?"
+    ],
+    "so": "Haa, waxaa jira maktabado online ah (Digital Libraries) oo aad ka iibsan karto buugaag ama aad si online ah ugu akhrisan karto. Waxaad ku geli kartaa adigoo isticmaalaya taleefankaaga ama computer-kaaga.",
+    "en": "Yes, digital libraries are available where you can purchase books or read them online. You can access them using your phone or computer.",
+    "source": "CITYCOT_Library.docx",
+    "id": "citycot_library_4"
+  },
+  {
+    "questions": [
+      "Maktabaddu ma leedahay computerro?",
+      "Ma ku daabacan karaa documents-ka maktabadda?",
+      "Maktabadda ma ka heli karaa adeegga printing-ka?",
+      "Ma jiraan printerro aan ku daabacan karo shaqadayda?",
+      "Haddii aan u baahdo inaan wax daabacdo, maktabadda ma iga caawin kartaa?",
+      "Does the library have computers?",
+      "Can I print documents at the library?",
+      "Is printing available in the library?",
+      "Are there printers available for students?",
+      "Can I get help with printing my work at the library?"
+    ],
+    "questions_so": [
+      "Maktabaddu ma leedahay computerro?",
+      "Ma ku daabacan karaa documents-ka maktabadda?",
+      "Maktabadda ma ka heli karaa adeegga printing-ka?",
+      "Ma jiraan printerro aan ku daabacan karo shaqadayda?",
+      "Haddii aan u baahdo inaan wax daabacdo, maktabadda ma iga caawin kartaa?"
+    ],
+    "questions_en": [
+      "Does the library have computers?",
+      "Can I print documents at the library?",
+      "Is printing available in the library?",
+      "Are there printers available for students?",
+      "Can I get help with printing my work at the library?"
+    ],
+    "so": "Haa, maktabaddu waxay leedahay kombiyuutarro iyo printerro aad u isticmaali karto adeegyada computer-ka iyo daabacaadda.",
+    "en": "Yes, the library has computers and printers available for computer use and printing services.",
+    "source": "CITYCOT_Library.docx",
+    "id": "citycot_library_5"
+  },
+  {
+    "questions": [
+      "Jaamacaddu imisa kulliyadood ayay leedahay?",
+      "Kulliyadaha CITYCOT University waa kuwee?",
+      "Kulliyadee ayaan ka dooran karaa jaamacadda?",
+      "How many faculties does CITYCOT University have?",
+      "What faculties are available at the university?",
+      "Which faculties can I choose from?"
+    ],
+    "questions_so": [
+      "Jaamacaddu imisa kulliyadood ayay leedahay?",
+      "Kulliyadaha CITYCOT University waa kuwee?",
+      "Kulliyadee ayaan ka dooran karaa jaamacadda?"
+    ],
+    "questions_en": [
+      "How many faculties does CITYCOT University have?",
+      "What faculties are available at the university?",
+      "Which faculties can I choose from?"
+    ],
+    "so": "CITYCOT University waxay leedahay afar kulliyadood:\nFaculty of Computer and Information Technology.\nFaculty of Health Science.\nFaculty of Natural Resources and Environmental Science.\nFaculty of Social Science and BBA.",
+    "en": "CITYCOT University has four faculties:\nFaculty of Computer and Information Technology.\nFaculty of Health Science.\nFaculty of Natural Resources and Environmental Science.\nFaculty of Social Science and BBA.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_1"
+  },
+  {
+    "questions": [
+      "Jaamacaddu heerar waxbarasho noocee ah ayay bixisaa?",
+      "Ma bixisaan waxbarashada Bachelor-ka?",
+      "Degree noocee ah ayaan ka qaadan karaa CITYCOT University?",
+      "What academic degree levels does the university offer?",
+      "Does the university offer Bachelor's degrees?",
+      "What degree can I study at CITYCOT University?"
+    ],
+    "questions_so": [
+      "Jaamacaddu heerar waxbarasho noocee ah ayay bixisaa?",
+      "Ma bixisaan waxbarashada Bachelor-ka?",
+      "Degree noocee ah ayaan ka qaadan karaa CITYCOT University?"
+    ],
+    "questions_en": [
+      "What academic degree levels does the university offer?",
+      "Does the university offer Bachelor's degrees?",
+      "What degree can I study at CITYCOT University?"
+    ],
+    "so": "CITYCOT University waxay bixisaa waxbarashada heerka Bachelor's Degree.",
+    "en": "CITYCOT University offers Bachelor's degree programs.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_2"
+  },
+  {
+    "questions": [
+      "Bachelor-ku imisa sano ayuu qaataa?",
+      "Muddada aan jaamacadda wax ku baranayo waa intee?",
+      "Degree-ga jaamacadda imisa sano ayaa lagu dhammeeyaa?",
+      "How many years does a Bachelor's degree take?",
+      "What is the duration of university studies?",
+      "How long does it take to complete a degree?"
+    ],
+    "questions_so": [
+      "Bachelor-ku imisa sano ayuu qaataa?",
+      "Muddada aan jaamacadda wax ku baranayo waa intee?",
+      "Degree-ga jaamacadda imisa sano ayaa lagu dhammeeyaa?"
+    ],
+    "questions_en": [
+      "How many years does a Bachelor's degree take?",
+      "What is the duration of university studies?",
+      "How long does it take to complete a degree?"
+    ],
+    "so": "Waxbarashada Bachelor's Degree waxay qaadataa 4 sano.",
+    "en": "A Bachelor's degree takes 4 years to complete.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_3"
+  },
+  {
+    "questions": [
+      "Maxaan baran karaa qaybta IT-ga?",
+      "Maaddooyinkee ayaa lagu bartaa Computer and Information Technology?",
+      "Marka aan dhammeeyo waxbarashada, shaqo noocee ah ayaan qaban karaa?",
+      "Ma noqon karaa qof iskiis u shaqeysta marka aan qalin-jabiyo?",
+      "What can I study in the IT field?",
+      "What subjects are included in Computer and Information Technology?",
+      "What kind of jobs can I do after graduation?",
+      "Can I work independently after graduating?"
+    ],
+    "questions_so": [
+      "Maxaan baran karaa qaybta IT-ga?",
+      "Maaddooyinkee ayaa lagu bartaa Computer and Information Technology?",
+      "Marka aan dhammeeyo waxbarashada, shaqo noocee ah ayaan qaban karaa?",
+      "Ma noqon karaa qof iskiis u shaqeysta marka aan qalin-jabiyo?"
+    ],
+    "questions_en": [
+      "What can I study in the IT field?",
+      "What subjects are included in Computer and Information Technology?",
+      "What kind of jobs can I do after graduation?",
+      "Can I work independently after graduating?"
+    ],
+    "so": "Qaybta Computer and Information Technology waxaad ka baran kartaa:\nInformation Technology.\nSoftware Engineering.\nComputer Science.\nMarkaad qalin-jabiso, waxaad noqon kartaa shaqaale ka shaqeeya xirfadda aad baratay, freelancer ama waxaad bilaabi kartaa ganacsi kuu gaar ah (startup business).",
+    "en": "In the Faculty of Computer and Information Technology, you can study:\nInformation Technology.\nSoftware Engineering.\nComputer Science.\nAfter graduation, you can work as an employee in your field of study, work as a freelancer, or start your own business.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_4"
+  },
+  {
+    "questions": [
+      "Luqaddee ayaa wax lagu dhigaa jaamacadda?",
+      "Casharrada English miyaa lagu dhigaa?",
+      "Macallimiintu luqaddee ayay wax ku dhigaan?",
+      "What is the language of instruction at the university?",
+      "Are classes taught in English?",
+      "Which language do lecturers use for teaching?"
+    ],
+    "questions_so": [
+      "Luqaddee ayaa wax lagu dhigaa jaamacadda?",
+      "Casharrada English miyaa lagu dhigaa?",
+      "Macallimiintu luqaddee ayay wax ku dhigaan?"
+    ],
+    "questions_en": [
+      "What is the language of instruction at the university?",
+      "Are classes taught in English?",
+      "Which language do lecturers use for teaching?"
+    ],
+    "so": "Luqadda wax lagu dhigto CITYCOT University waa English.",
+    "en": "The language of instruction at CITYCOT University is English.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_5"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay jadwallo waxbarasho oo kala duwan?",
+      "Ma jiraan fasallo leh waqtiyo kala duwan?",
+      "Ma heli karaa jadwal ku habboon waqtigayga?",
+      "Does the university offer different class schedules?",
+      "Are there classes with different study times?",
+      "Are different class schedules available?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay jadwallo waxbarasho oo kala duwan?",
+      "Ma jiraan fasallo leh waqtiyo kala duwan?",
+      "Ma heli karaa jadwal ku habboon waqtigayga?"
+    ],
+    "questions_en": [
+      "Does the university offer different class schedules?",
+      "Are there classes with different study times?",
+      "Are different class schedules available?"
+    ],
+    "so": "Haa, jaamacaddu waxay leedahay jadwallo waxbarasho oo kala duwan.",
+    "en": "Yes, the university offers different class schedules.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_6"
+  },
+  {
+    "questions": [
+      "Semester-ku goorma ayuu bilaabmaa?",
+      "Goorma ayay waxbarashadu bilaabataa?",
+      "Semester-ku goorma ayuu dhammaadaa?",
+      "When does the semester start?",
+      "When does the academic year begin?",
+      "When does the semester end?"
+    ],
+    "questions_so": [
+      "Semester-ku goorma ayuu bilaabmaa?",
+      "Goorma ayay waxbarashadu bilaabataa?",
+      "Semester-ku goorma ayuu dhammaadaa?"
+    ],
+    "questions_en": [
+      "When does the semester start?",
+      "When does the academic year begin?",
+      "When does the semester end?"
+    ],
+    "so": "Semester-ku wuxuu bilaabmaa bisha September, wuxuuna dhammaadaa bisha May.",
+    "en": "The semester starts in September and ends in May.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_7"
+  },
+  {
+    "questions": [
+      "Fasaxa semester-ku goorma ayuu bilaabmaa?",
+      "Ardaydu bilaha kee ayay fasax yihiin?",
+      "Goorma ayay ardaydu helaan fasaxa semester-ka?",
+      "When does the semester break start?",
+      "During which months are students on break?",
+      "When do students get their semester vacation?"
+    ],
+    "questions_so": [
+      "Fasaxa semester-ku goorma ayuu bilaabmaa?",
+      "Ardaydu bilaha kee ayay fasax yihiin?",
+      "Goorma ayay ardaydu helaan fasaxa semester-ka?"
+    ],
+    "questions_en": [
+      "When does the semester break start?",
+      "During which months are students on break?",
+      "When do students get their semester vacation?"
+    ],
+    "so": "Fasaxa semester-ku wuxuu socdaa laga bilaabo bisha May ilaa bisha August.",
+    "en": "The semester break runs from May to August.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_8"
+  },
+  {
+    "questions": [
+      "Halkee ayaan ka heli karaa academic calendar-ka?",
+      "Xaggee laga helaa jadwalka fasallada?",
+      "Xafiiskee ayaan ka weydiin karaa jadwalka waxbarashada?",
+      "Where can I get the academic calendar?",
+      "Where can I find the class timetable?",
+      "Which office should I visit to get the academic schedule?"
+    ],
+    "questions_so": [
+      "Halkee ayaan ka heli karaa academic calendar-ka?",
+      "Xaggee laga helaa jadwalka fasallada?",
+      "Xafiiskee ayaan ka weydiin karaa jadwalka waxbarashada?"
+    ],
+    "questions_en": [
+      "Where can I get the academic calendar?",
+      "Where can I find the class timetable?",
+      "Which office should I visit to get the academic schedule?"
+    ],
+    "so": "Academic Calendar-ka waxaad ka heli kartaa Xafiiska Academic Affairs, halka jadwalka fasallada aad ka heli karto xafiisyada kulliyadaha.",
+    "en": "You can get the Academic Calendar from the Academic Affairs Office, while the class timetable is available at the faculty offices.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_9"
+  },
+  {
+    "questions": [
+      "Imisa boqolkiiba ayaan u baahanahay inaan fasalka xaadiro?",
+      "Waa imisa attendance-ka looga baahan yahay ardayga?",
+      "Haddii aan fasallo ka maqnaado, imisa attendance ah ayaan u baahanahay?",
+      "What is the minimum attendance requirement?",
+      "What attendance percentage is required from students?",
+      "How much class attendance do I need?"
+    ],
+    "questions_so": [
+      "Imisa boqolkiiba ayaan u baahanahay inaan fasalka xaadiro?",
+      "Waa imisa attendance-ka looga baahan yahay ardayga?",
+      "Haddii aan fasallo ka maqnaado, imisa attendance ah ayaan u baahanahay?"
+    ],
+    "questions_en": [
+      "What is the minimum attendance requirement?",
+      "What attendance percentage is required from students?",
+      "How much class attendance do I need?"
+    ],
+    "so": "Ardayga waxaa looga baahan yahay inuu fasalka xaadiro ugu yaraan 90%.",
+    "en": "Students are required to maintain at least 90% class attendance.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_10"
+  },
+  {
+    "questions": [
+      "Haddii aan maaddo ku dhaco, maxaan sameynayaa?",
+      "Sideen dib ugu geli karaa maaddo aan ku dhacay?",
+      "Haddii aan course ku dhaco, ma geli karaa imtixaan kale?",
+      "What should I do if I fail a course?",
+      "How can I repeat a course that I failed?",
+      "Can I take another exam if I fail a course?"
+    ],
+    "questions_so": [
+      "Haddii aan maaddo ku dhaco, maxaan sameynayaa?",
+      "Sideen dib ugu geli karaa maaddo aan ku dhacay?",
+      "Haddii aan course ku dhaco, ma geli karaa imtixaan kale?"
+    ],
+    "questions_en": [
+      "What should I do if I fail a course?",
+      "How can I repeat a course that I failed?",
+      "Can I take another exam if I fail a course?"
+    ],
+    "so": "Haddii aad maaddo ku dhacdo, waxaad u baahan tahay inaad gasho Re-exam.",
+    "en": "If you fail a course, you need to take a Re-exam.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_11"
+  },
+  {
+    "questions": [
+      "Ardaygu ugu badnaan imisa credit ayuu qaadan karaa?",
+      "Waa imisa tirada credits-ka la oggol yahay?",
+      "Semester-kii imisa credit ayaan qaadan karaa?",
+      "What is the maximum credit load?",
+      "How many credits can a student take?",
+      "What is the allowed number of credits per semester?"
+    ],
+    "questions_so": [
+      "Ardaygu ugu badnaan imisa credit ayuu qaadan karaa?",
+      "Waa imisa tirada credits-ka la oggol yahay?",
+      "Semester-kii imisa credit ayaan qaadan karaa?"
+    ],
+    "questions_en": [
+      "What is the maximum credit load?",
+      "How many credits can a student take?",
+      "What is the allowed number of credits per semester?"
+    ],
+    "so": "Tirada credit-yada ugu badan ee ardaygu qaadan karo waa 49 credits.",
+    "en": "The maximum credit load is 49 credits.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_12"
+  },
+  {
+    "questions": [
+      "Goorma ayuu internship-ku dhacaa?",
+      "Ardaydu goorma ayay bilaabaan tababarka shaqada?",
+      "Sideen ku codsan karaa internship-ka?",
+      "When does the internship take place?",
+      "When do students start their practical training?",
+      "How can I apply for an internship?"
+    ],
+    "questions_so": [
+      "Goorma ayuu internship-ku dhacaa?",
+      "Ardaydu goorma ayay bilaabaan tababarka shaqada?",
+      "Sideen ku codsan karaa internship-ka?"
+    ],
+    "questions_en": [
+      "When does the internship take place?",
+      "When do students start their practical training?",
+      "How can I apply for an internship?"
+    ],
+    "so": "Internship-ku wuxuu dhacaa bisha May. Ardaygu wuxuu u baahan yahay inuu codsado si uu uga qayb galo.",
+    "en": "The internship takes place in May. Students need to apply to participate.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_13"
+  },
+  {
+    "questions": [
+      "Goorma ayaan bilaabayaa mashruuca qalin-jabinta?",
+      "Semester-kee ayaa laga bilaabaa FYP?",
+      "Ardaygu goorma ayuu bilaabaa Final Year Project-kiisa?",
+      "When should I start my graduation project?",
+      "In which semester does the FYP begin?",
+      "When do students start their Final Year Project?"
+    ],
+    "questions_so": [
+      "Goorma ayaan bilaabayaa mashruuca qalin-jabinta?",
+      "Semester-kee ayaa laga bilaabaa FYP?",
+      "Ardaygu goorma ayuu bilaabaa Final Year Project-kiisa?"
+    ],
+    "questions_en": [
+      "When should I start my graduation project?",
+      "In which semester does the FYP begin?",
+      "When do students start their Final Year Project?"
+    ],
+    "so": "Markaad gaarto Semester 7, waxaa lagaa rabaa inaad bilowdo Final Year Project (FYP).",
+    "en": "When you reach Semester 7, you are required to start your Final Year Project (FYP).",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_14"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay Academic Advisor?",
+      "Sideen ku heli karaa la-taliye waxbarasho?",
+      "Xaggee ayaan ka raadsan karaa qof iga caawiya arrimaha waxbarashada?",
+      "Xafiiskee ayaan tagayaa si aan ula kulmo Academic Advisor?",
+      "Does the university provide an Academic Advisor?",
+      "How can I get an academic advisor?",
+      "Where can I find someone to guide me with my studies?",
+      "Which office should I visit to meet an Academic Advisor?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay Academic Advisor?",
+      "Sideen ku heli karaa la-taliye waxbarasho?",
+      "Xaggee ayaan ka raadsan karaa qof iga caawiya arrimaha waxbarashada?",
+      "Xafiiskee ayaan tagayaa si aan ula kulmo Academic Advisor?"
+    ],
+    "questions_en": [
+      "Does the university provide an Academic Advisor?",
+      "How can I get an academic advisor?",
+      "Where can I find someone to guide me with my studies?",
+      "Which office should I visit to meet an Academic Advisor?"
+    ],
+    "so": "Haa, waxaad heli kartaa Academic Advisor. Si aad u hesho, booqo xafiiska kulliyaddaada.",
+    "en": "Yes, an Academic Advisor is available. To get one, please visit your faculty office.",
+    "source": "CITYCOT_Academic_Affairs.docx",
+    "id": "citycot_academic_affairs_15"
+  },
+  {
+    "questions": [
+      "Sideen ugu xirmi karaa Wi-Fi-ga jaamacadda?",
+      "Jaamacaddu ma leedahay Wi-Fi ay ardaydu isticmaalaan?",
+      "Maxaan u baahanahay si aan internet uga helo campus-ka?",
+      "Router ma u baahanahay si aan internet u isticmaalo?",
+      "Sideen internet ugu heli karaa gudaha jaamacadda?",
+      "How can I connect to the campus Wi-Fi?",
+      "Does the university provide Wi-Fi for students?",
+      "What do I need to access the internet on campus?",
+      "Do I need a router to use the internet?",
+      "How can I get internet access at the university?"
+    ],
+    "questions_so": [
+      "Sideen ugu xirmi karaa Wi-Fi-ga jaamacadda?",
+      "Jaamacaddu ma leedahay Wi-Fi ay ardaydu isticmaalaan?",
+      "Maxaan u baahanahay si aan internet uga helo campus-ka?",
+      "Router ma u baahanahay si aan internet u isticmaalo?",
+      "Sideen internet ugu heli karaa gudaha jaamacadda?"
+    ],
+    "questions_en": [
+      "How can I connect to the campus Wi-Fi?",
+      "Does the university provide Wi-Fi for students?",
+      "What do I need to access the internet on campus?",
+      "Do I need a router to use the internet?",
+      "How can I get internet access at the university?"
+    ],
+    "so": "Si aad internet uga isticmaasho jaamacadda, waxaad u baahan tahay router iyo xirmo internet oo aad ka hesho shirkadaha isgaarsiinta. Router-kaaga ayaad ku xiran kartaa adeegga internet-ka ee shirkadda aad isticmaasho si aad u hesho signal-ka internet-ka.",
+    "en": "To access the internet on campus, you need a router and an internet package from a telecommunications provider. You can connect your router to the provider's internet service to receive an internet signal.",
+    "source": "CITYCOT_ICT.docx",
+    "id": "citycot_ict_1"
+  },
+  {
+    "questions": [
+      "Ma leeyahay email jaamacadeed?",
+      "Sideen ku heli karaa email-ka jaamacadda?",
+      "Yaa ii samaynaya email-ka jaamacadda?",
+      "Xaggee laga sameeyaa university email?",
+      "Shaqaalaha jaamacadda email gaar ah ma leeyihiin?",
+      "Do I have a university email account?",
+      "How can I get a university email?",
+      "Who creates the university email account?",
+      "Where can I request a university email?",
+      "Do university staff members have official email accounts?"
+    ],
+    "questions_so": [
+      "Ma leeyahay email jaamacadeed?",
+      "Sideen ku heli karaa email-ka jaamacadda?",
+      "Yaa ii samaynaya email-ka jaamacadda?",
+      "Xaggee laga sameeyaa university email?",
+      "Shaqaalaha jaamacadda email gaar ah ma leeyihiin?"
+    ],
+    "questions_en": [
+      "Do I have a university email account?",
+      "How can I get a university email?",
+      "Who creates the university email account?",
+      "Where can I request a university email?",
+      "Do university staff members have official email accounts?"
+    ],
+    "so": "Haa, shaqaalaha jaamacaddu waxay leeyihiin email rasmi ah. Email-ka waxaa kuu samaynaya xafiiska HR, kaas oo u sameeya shaqaalaha jaamacadda.",
+    "en": "Yes, university staff members have official email accounts. The HR Office creates these email accounts for university employees.",
+    "source": "CITYCOT_ICT.docx",
+    "id": "citycot_ict_2"
+  },
+  {
+    "questions": [
+      "Password-kii portal-ka waan ilaaway, maxaan sameeyaa?",
+      "Sideen u beddelaa password-ka Student Portal-ka?",
+      "Ma soo ceshan karaa password-kayga?",
+      "Haddii aanan geli karin portal-ka sideen u xallin karaa?",
+      "Forget Password-ka ma isticmaali karaa?",
+      "Yaan la xiriiraa haddii aan password-ka beddeli waayo?",
+      "I forgot my portal password. What should I do?",
+      "How can I change my Student Portal password?",
+      "Can I recover my password?",
+      "What should I do if I cannot log in to the portal?",
+      "Can I use the Forgot Password option?",
+      "Who can help me if I cannot reset my password?"
+    ],
+    "questions_so": [
+      "Password-kii portal-ka waan ilaaway, maxaan sameeyaa?",
+      "Sideen u beddelaa password-ka Student Portal-ka?",
+      "Ma soo ceshan karaa password-kayga?",
+      "Haddii aanan geli karin portal-ka sideen u xallin karaa?",
+      "Forget Password-ka ma isticmaali karaa?",
+      "Yaan la xiriiraa haddii aan password-ka beddeli waayo?"
+    ],
+    "questions_en": [
+      "I forgot my portal password. What should I do?",
+      "How can I change my Student Portal password?",
+      "Can I recover my password?",
+      "What should I do if I cannot log in to the portal?",
+      "Can I use the Forgot Password option?",
+      "Who can help me if I cannot reset my password?"
+    ],
+    "so": "Haddii aad ilowdo password-ka portal-ka, waxaad dib u beddeli kartaa adigoo adeegsanaya email-kii aad hore ugu diiwaangashanayd. Dooro Forgot Password si aad u bilowdo beddelka password-ka. Haddii ay kugu adkaato, waxaad caawimaad ka heli kartaa System Manager-ka.",
+    "en": "If you forget your portal password, you can reset it using the email address you previously registered. Select Forgot Password to start the password reset process. If you have difficulty, you can get assistance from the System Manager.",
+    "source": "CITYCOT_ICT.docx",
+    "id": "citycot_ict_3"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay LMS?",
+      "Ma jiraa nidaam waxbarasho oo online ah?",
+      "Sideen u isticmaalaa E-learning system-ka?",
+      "Ma ku qaadan karaa casharro online ah?",
+      "Imtixaannada online-ka ah xaggee lagu galaa?",
+      "Sideen isaga diiwaangeliyaa waxbarashada online-ka?",
+      "Does the university have an LMS?",
+      "Is there an online learning system?",
+      "How do I use the e-learning system?",
+      "Can I attend online classes?",
+      "Where can I take online examinations?",
+      "How do I register for online learning?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay LMS?",
+      "Ma jiraa nidaam waxbarasho oo online ah?",
+      "Sideen u isticmaalaa E-learning system-ka?",
+      "Ma ku qaadan karaa casharro online ah?",
+      "Imtixaannada online-ka ah xaggee lagu galaa?",
+      "Sideen isaga diiwaangeliyaa waxbarashada online-ka?"
+    ],
+    "questions_en": [
+      "Does the university have an LMS?",
+      "Is there an online learning system?",
+      "How do I use the e-learning system?",
+      "Can I attend online classes?",
+      "Where can I take online examinations?",
+      "How do I register for online learning?"
+    ],
+    "so": "Haa, jaamacaddu waxay leedahay nidaamka E-learning (LMS). Nidaamkan waxaa loo isticmaalaa waxbarashada online-ka ah. Waxaad isaga diiwaangelin kartaa online, waxaadna ku qaadan kartaa casharro, ku samayn kartaa attendance, sidoo kalena waxaad ku geli kartaa imtixaannada online-ka ah.",
+    "en": "Yes, the university has an E-learning Management System (LMS). It is used for online learning. You can register online, attend lessons, complete attendance activities, and take examinations through the system.",
+    "source": "CITYCOT_ICT.docx",
+    "id": "citycot_ict_4"
+  },
+  {
+    "questions": [
+      "Goorma ayuu Computer Lab-ku furan yahay?",
+      "Computer Lab-ka ma isticmaali karaa wakhti kasta?",
+      "Saacaddee ayaan geli karaa Computer Lab-ka?",
+      "Lab-ku goorma ayuu ardayda u furan yahay?",
+      "Ma isticmaali karaa computer-ka jaamacadda marka aan practical leeyahay?",
+      "When is the computer lab open?",
+      "Can I use the computer lab at any time?",
+      "What time can I access the computer lab?",
+      "When is the lab available for students?",
+      "Can I use the university computers during practical sessions?"
+    ],
+    "questions_so": [
+      "Goorma ayuu Computer Lab-ku furan yahay?",
+      "Computer Lab-ka ma isticmaali karaa wakhti kasta?",
+      "Saacaddee ayaan geli karaa Computer Lab-ka?",
+      "Lab-ku goorma ayuu ardayda u furan yahay?",
+      "Ma isticmaali karaa computer-ka jaamacadda marka aan practical leeyahay?"
+    ],
+    "questions_en": [
+      "When is the computer lab open?",
+      "Can I use the computer lab at any time?",
+      "What time can I access the computer lab?",
+      "When is the lab available for students?",
+      "Can I use the university computers during practical sessions?"
+    ],
+    "so": "Computer Lab-ku inta badan wuxuu furan yahay marka ay ardaydu leeyihiin casharro Practical ah. Waxaad isticmaali kartaa marka jadwalka fasalkaagu ku jiro Practical ama cashar ka dhacaya Computer Lab-ka.",
+    "en": "The computer lab is generally open when students have practical classes. You can use it when your class timetable includes a practical session or a lesson scheduled in the computer lab.",
+    "source": "CITYCOT_ICT.docx",
+    "id": "citycot_ict_5"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay naadiyo arday?",
+      "Ma ku biiri karaa koox ardayeed?",
+      "Sideen uga mid noqon karaa naadiyada jaamacadda?",
+      "Ma jiraan kooxo ay ardaydu ku kulmaan oo ay wax wada qabtaan?",
+      "Does the university have student clubs?",
+      "Can I join a student club?",
+      "How can I become a member of a student group?",
+      "Are there student groups where we can participate in activities?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay naadiyo arday?",
+      "Ma ku biiri karaa koox ardayeed?",
+      "Sideen uga mid noqon karaa naadiyada jaamacadda?",
+      "Ma jiraan kooxo ay ardaydu ku kulmaan oo ay wax wada qabtaan?"
+    ],
+    "questions_en": [
+      "Does the university have student clubs?",
+      "Can I join a student club?",
+      "How can I become a member of a student group?",
+      "Are there student groups where we can participate in activities?"
+    ],
+    "so": "Waqtigan xaadirka ah, jaamacaddu ma laha naadiyo arday oo si rasmi ah u shaqeeya. Sidoo kale ma jiro nidaam rasmi ah oo ardaydu ku biiraan naadiyo.",
+    "en": "At the moment, the university does not have officially operating student clubs. There is also no formal membership system for joining clubs.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_1"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay bas ardayda qaada?",
+      "Gaadiid ardayda loogu talagalay ma jiraa?",
+      "Jaamacaddu ma bixisaa adeegga transport-ka?",
+      "Ma jiraa bas ardayda geeya jaamacadda?",
+      "Gaadiidka jaamacaddu lacag ma leeyahay?",
+      "Does the university provide student transportation?",
+      "Is there a university bus for students?",
+      "Does the university offer a transport service?",
+      "Is there a bus that takes students to campus?",
+      "Is university transportation available for a fee?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay bas ardayda qaada?",
+      "Gaadiid ardayda loogu talagalay ma jiraa?",
+      "Jaamacaddu ma bixisaa adeegga transport-ka?",
+      "Ma jiraa bas ardayda geeya jaamacadda?",
+      "Gaadiidka jaamacaddu lacag ma leeyahay?"
+    ],
+    "questions_en": [
+      "Does the university provide student transportation?",
+      "Is there a university bus for students?",
+      "Does the university offer a transport service?",
+      "Is there a bus that takes students to campus?",
+      "Is university transportation available for a fee?"
+    ],
+    "so": "CITYCOT University ma bixiso adeeg gaadiid oo ardayda loogu talagalay. Arday kastaa wuxuu isagu ka soo gaadiid qaataa gurigiisa ama meesha uu joogo.",
+    "en": "CITYCOT University does not provide a transportation service for students. Students are responsible for arranging their own transportation to and from the university.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_2"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay hostel?",
+      "Hoy ardayeed ma ka heli karaa jaamacadda?",
+      "Ardayda meel ay degaan ma loo diyaariyaa?",
+      "Jaamacaddu ma bixisaa hoy loogu talagalay ardayda?",
+      "Ma jiraa dormitory ay ardaydu degi karaan?",
+      "Does the university have a student hostel?",
+      "Is student accommodation available?",
+      "Does the university provide housing for students?",
+      "Is there a dormitory for students?",
+      "Can I get accommodation through the university?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay hostel?",
+      "Hoy ardayeed ma ka heli karaa jaamacadda?",
+      "Ardayda meel ay degaan ma loo diyaariyaa?",
+      "Jaamacaddu ma bixisaa hoy loogu talagalay ardayda?",
+      "Ma jiraa dormitory ay ardaydu degi karaan?"
+    ],
+    "questions_en": [
+      "Does the university have a student hostel?",
+      "Is student accommodation available?",
+      "Does the university provide housing for students?",
+      "Is there a dormitory for students?",
+      "Can I get accommodation through the university?"
+    ],
+    "so": "CITYCOT University ma laha hostel ama hoy gaar ah oo ardaydu degaan. Sidaas darteed, ardaydu iyaga ayaa raadsada hoyga ay degayaan.",
+    "en": "CITYCOT University does not have a student hostel or designated student accommodation. Students are responsible for arranging their own housing.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_3"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma bixisaa la-talin ardayda?",
+      "Haddii aan dhibaato qabo yaan la hadlaa?",
+      "Ma heli karaa qof aan kala hadlo dhibaatooyinkayga?",
+      "Adeegga counselling-ka ma ka jiraa jaamacadda?",
+      "Haddii aan u baahdo taageero iyo talo maxaan sameeyaa?",
+      "Does the university provide student counselling?",
+      "Who can I talk to if I have a problem?",
+      "Can I speak to someone about my personal difficulties?",
+      "Is counselling available at the university?",
+      "Where can I get support and advice?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma bixisaa la-talin ardayda?",
+      "Haddii aan dhibaato qabo yaan la hadlaa?",
+      "Ma heli karaa qof aan kala hadlo dhibaatooyinkayga?",
+      "Adeegga counselling-ka ma ka jiraa jaamacadda?",
+      "Haddii aan u baahdo taageero iyo talo maxaan sameeyaa?"
+    ],
+    "questions_en": [
+      "Does the university provide student counselling?",
+      "Who can I talk to if I have a problem?",
+      "Can I speak to someone about my personal difficulties?",
+      "Is counselling available at the university?",
+      "Where can I get support and advice?"
+    ],
+    "so": "Waqtigan xaadirka ah, jaamacaddu ma bixiso adeeg counselling oo gaar ah oo ardaydu uga faa'iidaysan karaan la-talinta.",
+    "en": "At the moment, the university does not provide a dedicated counselling service for students.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_4"
+  },
+  {
+    "questions": [
+      "Jaamacadda ma ka jiraa adeeg first aid ah?",
+      "Haddii aan xanuunsado anigoo jaamacadda jooga maxaan sameeyaa?",
+      "Gargaar caafimaad ma laga heli karaa gudaha jaamacadda?",
+      "Haddii xaalad degdeg ah dhacdo ma heli karaa first aid?",
+      "Jaamacaddu ma leedahay adeeg caafimaad oo ardayda caawiya?",
+      "Is first aid available at the university?",
+      "What should I do if I become sick on campus?",
+      "Is medical assistance available at the university?",
+      "Can I get first aid in an emergency?",
+      "Does the university provide health assistance for students?"
+    ],
+    "questions_so": [
+      "Jaamacadda ma ka jiraa adeeg first aid ah?",
+      "Haddii aan xanuunsado anigoo jaamacadda jooga maxaan sameeyaa?",
+      "Gargaar caafimaad ma laga heli karaa gudaha jaamacadda?",
+      "Haddii xaalad degdeg ah dhacdo ma heli karaa first aid?",
+      "Jaamacaddu ma leedahay adeeg caafimaad oo ardayda caawiya?"
+    ],
+    "questions_en": [
+      "Is first aid available at the university?",
+      "What should I do if I become sick on campus?",
+      "Is medical assistance available at the university?",
+      "Can I get first aid in an emergency?",
+      "Does the university provide health assistance for students?"
+    ],
+    "so": "Haa, adeegga gargaarka degdegga ah (First Aid) wuu jiraa. Haddii aad xanuunsato ama xaalad degdeg ahi kugu timaaddo, waad heli kartaa gargaar. Adeeggan ma laha xarun rasmi ah oo gaar ah oo lagu bixiyo.",
+    "en": "Yes, first aid assistance is available at the university. If you become sick or experience an emergency, you can receive assistance. However, there is no separate designated facility for this service.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_5"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma qabataa ciyaaro?",
+      "Ma jiraan dhaqdhaqaaqyo ardaydu ka qayb qaataan?",
+      "Ardaydu ma leeyihiin barnaamijyo isboorti?",
+      "Ma jiraan tartamo ciyaareed oo jaamacaddu qabato?",
+      "Jaamacaddu ma abaabushaa waxqabadyada ardayda?",
+      "Does the university organize sports activities?",
+      "Are there activities for students to participate in?",
+      "Does the university have student sports programs?",
+      "Are there sports competitions at the university?",
+      "Does the university organize student activities?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma qabataa ciyaaro?",
+      "Ma jiraan dhaqdhaqaaqyo ardaydu ka qayb qaataan?",
+      "Ardaydu ma leeyihiin barnaamijyo isboorti?",
+      "Ma jiraan tartamo ciyaareed oo jaamacaddu qabato?",
+      "Jaamacaddu ma abaabushaa waxqabadyada ardayda?"
+    ],
+    "questions_en": [
+      "Does the university organize sports activities?",
+      "Are there activities for students to participate in?",
+      "Does the university have student sports programs?",
+      "Are there sports competitions at the university?",
+      "Does the university organize student activities?"
+    ],
+    "so": "Waqtigan xaadirka ah, jaamacaddu ma qabato barnaamijyo isboorti ama waxqabadyada ciyaaraha ardayda.",
+    "en": "At the moment, the university does not organize sports programs or student sports activities.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_6"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma ka caawisaa ardayda shaqo raadinta?",
+      "Ma jiraa adeeg career support ah?",
+      "Ardayda ma la siiyaa caawimaad ku saabsan helitaanka shaqo?",
+      "Jaamacaddu ma leedahay career services?",
+      "Ma heli karaa taageero ku saabsan shaqo raadinta?",
+      "Does the university help students find jobs?",
+      "Are career support services available?",
+      "Does the university assist students with employment opportunities?",
+      "Does the university have career services?",
+      "Can I receive help with finding a job?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma ka caawisaa ardayda shaqo raadinta?",
+      "Ma jiraa adeeg career support ah?",
+      "Ardayda ma la siiyaa caawimaad ku saabsan helitaanka shaqo?",
+      "Jaamacaddu ma leedahay career services?",
+      "Ma heli karaa taageero ku saabsan shaqo raadinta?"
+    ],
+    "questions_en": [
+      "Does the university help students find jobs?",
+      "Are career support services available?",
+      "Does the university assist students with employment opportunities?",
+      "Does the university have career services?",
+      "Can I receive help with finding a job?"
+    ],
+    "so": "Haa, jaamacaddu waxay leedahay adeegyo la xiriira shaqo-raadinta (Career Services) oo ardaydu ka heli karaan taageero ku saabsan arrimaha shaqada.",
+    "en": "Yes, the university provides Career Services to support students with employment-related matters.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_7"
+  },
+  {
+    "questions": [
+      "Sideen cabasho ugu gudbin karaa jaamacadda?",
+      "Haddii aan dhibaato qabo sideen uga dacwoon karaa?",
+      "Maxaan sameeyaa haddii aan cabasho ka qabo adeeg jaamacadeed?",
+      "Sidee loo gudbiyaa cabashada ardayga?",
+      "Haddii aan cabasho leeyahay nidaamkee ayaan raacayaa?",
+      "How can I submit a complaint to the university?",
+      "What should I do if I have a problem?",
+      "How can I complain about a university service?",
+      "What is the procedure for submitting a student complaint?",
+      "What steps should I follow to make a complaint?"
+    ],
+    "questions_so": [
+      "Sideen cabasho ugu gudbin karaa jaamacadda?",
+      "Haddii aan dhibaato qabo sideen uga dacwoon karaa?",
+      "Maxaan sameeyaa haddii aan cabasho ka qabo adeeg jaamacadeed?",
+      "Sidee loo gudbiyaa cabashada ardayga?",
+      "Haddii aan cabasho leeyahay nidaamkee ayaan raacayaa?"
+    ],
+    "questions_en": [
+      "How can I submit a complaint to the university?",
+      "What should I do if I have a problem?",
+      "How can I complain about a university service?",
+      "What is the procedure for submitting a student complaint?",
+      "What steps should I follow to make a complaint?"
+    ],
+    "so": "Haddii aad cabasho qabto, waxaad ku gudbin kartaa adigoo raacaya nidaamka cabashooyinka ee jaamacadda. Waxaa muhiim ah inaad cabashadaada u gudbiso si waafaqsan nidaamkaas.",
+    "en": "If you have a complaint, you can submit it by following the university's complaint procedure. Make sure to follow the established process when submitting your complaint.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_8"
+  },
+  {
+    "questions": [
+      "Waa maxay xeerarka anshaxa ardayda?",
+      "Jaamacaddu ma leedahay xeer labis?",
+      "Sidee ayay tahay in ardaygu u labisto?",
+      "Maxaa laga rabaa ardayga dhanka anshaxa?",
+      "Xeerarka ardayda iyo labiskooda xaggee ku cad yihiin?",
+      "What is the student code of conduct?",
+      "Does the university have a dress code?",
+      "How should students dress at the university?",
+      "What behavior is expected from students?",
+      "Where can I find the student conduct and dress code rules?"
+    ],
+    "questions_so": [
+      "Waa maxay xeerarka anshaxa ardayda?",
+      "Jaamacaddu ma leedahay xeer labis?",
+      "Sidee ayay tahay in ardaygu u labisto?",
+      "Maxaa laga rabaa ardayga dhanka anshaxa?",
+      "Xeerarka ardayda iyo labiskooda xaggee ku cad yihiin?"
+    ],
+    "questions_en": [
+      "What is the student code of conduct?",
+      "Does the university have a dress code?",
+      "How should students dress at the university?",
+      "What behavior is expected from students?",
+      "Where can I find the student conduct and dress code rules?"
+    ],
+    "so": "Ardayda waxaa laga rabaa inay ilaaliyaan anshaxa iyo labiska waafaqsan xeerarka jaamacadda. Xeerarka anshaxa iyo labiska ayaa tilmaamaya hab-dhaqanka iyo labiska laga filayo arday kasta.",
+    "en": "Students are expected to maintain proper conduct and dress according to the university's regulations. The student conduct and dress code rules outline the expected behavior and appearance of every student.",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_9"
+  },
+  {
+    "questions": [
+      "Jaamacaddu ma leedahay Student Union?",
+      "Urur ardayeed ma ka jiraa jaamacadda?",
+      "Ardaydu ma leeyihiin urur matala?",
+      "Sidee loo doortaa hoggaanka Student Union-ka?",
+      "Ma jiraa urur u dooda danaha ardayda?",
+      "Does the university have a Student Union?",
+      "Is there a student association at the university?",
+      "Do students have a representative union?",
+      "How is the Student Union leadership elected?",
+      "Is there an organization that represents student interests?"
+    ],
+    "questions_so": [
+      "Jaamacaddu ma leedahay Student Union?",
+      "Urur ardayeed ma ka jiraa jaamacadda?",
+      "Ardaydu ma leeyihiin urur matala?",
+      "Sidee loo doortaa hoggaanka Student Union-ka?",
+      "Ma jiraa urur u dooda danaha ardayda?"
+    ],
+    "questions_en": [
+      "Does the university have a Student Union?",
+      "Is there a student association at the university?",
+      "Do students have a representative union?",
+      "How is the Student Union leadership elected?",
+      "Is there an organization that represents student interests?"
+    ],
+    "so": "Haa, jaamacaddu waxay leedahay Student Union oo matala ardayda. Ururkani wuxuu ardayda siinayaa meel ay ku yeeshaan matalaad iyo ka-qaybgal arrimaha ardayda.",
+    "en": "Yes, the university has a Student Union that represents students. It provides students with representation and participation in student-related matters",
+    "source": "CITYCOT_Student_Affairs.docx",
+    "id": "citycot_student_affairs_10"
+  },
+  {
+    "questions": [
+      "Goorma ayaa la galayaa imtixaanka Midterm-ka?",
+      "Bisha kee ayuu dhacayaa Midterm-ku?",
+      "Imtixaanka bartamaha semester-ka goormuu dhacayaa?",
+      "Goorma ayay imtixaannada semester-ku bilaabmaan?",
+      "When will the midterm exams take place?",
+      "In which month are the midterm exams held?",
+      "When is the mid-semester examination?",
+      "When do the midterm examinations start?"
+    ],
+    "questions_so": [
+      "Goorma ayaa la galayaa imtixaanka Midterm-ka?",
+      "Bisha kee ayuu dhacayaa Midterm-ku?",
+      "Imtixaanka bartamaha semester-ka goormuu dhacayaa?",
+      "Goorma ayay imtixaannada semester-ku bilaabmaan?"
+    ],
+    "questions_en": [
+      "When will the midterm exams take place?",
+      "In which month are the midterm exams held?",
+      "When is the mid-semester examination?",
+      "When do the midterm examinations start?"
+    ],
+    "so": "Imtixaanka Midterm-ka waxaa la qaadaa bisha November, bartamaha semester-ka.",
+    "en": "The midterm examinations take place in November, during the middle of the semester.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_1"
+  },
+  {
+    "questions": [
+      "Goorma ayaa la galayaa imtixaanka Final-ka?",
+      "Final-ku waa goorma?",
+      "Bisha kee ayuu dhacayaa imtixaanka dhammaadka semester-ku?",
+      "Goorma ayuu bilaabmayaa imtixaanka ugu dambeeya?",
+      "When will the final exams take place?",
+      "When are the final examinations?",
+      "In which month will the final exams be held?",
+      "When does the end-of-semester examination start?"
+    ],
+    "questions_so": [
+      "Goorma ayaa la galayaa imtixaanka Final-ka?",
+      "Final-ku waa goorma?",
+      "Bisha kee ayuu dhacayaa imtixaanka dhammaadka semester-ku?",
+      "Goorma ayuu bilaabmayaa imtixaanka ugu dambeeya?"
+    ],
+    "questions_en": [
+      "When will the final exams take place?",
+      "When are the final examinations?",
+      "In which month will the final exams be held?",
+      "When does the end-of-semester examination start?"
+    ],
+    "so": "Imtixaanka Final-ka waxaa la galayaa January 2027.",
+    "en": "The final examinations will take place in January 2027.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_2"
+  },
+  {
+    "questions": [
+      "Xaggee ayaan ka helayaa jadwalka imtixaanka?",
+      "Sideen ku ogaan karaa maalinta aan imtixaanka galayo?",
+      "Jadwalka imtixaanka xaggee lagu soo dhejiyaa?",
+      "App-ka jaamacadda ma laga helayaa jadwalka?",
+      "WhatsApp-ka ardayda ma lagu soo diraa jadwalka?",
+      "Where can I find the exam timetable?",
+      "How can I know my examination date?",
+      "Where is the examination schedule posted?",
+      "Is the exam timetable available on the university app?",
+      "Is the timetable shared in the students' WhatsApp group?"
+    ],
+    "questions_so": [
+      "Xaggee ayaan ka helayaa jadwalka imtixaanka?",
+      "Sideen ku ogaan karaa maalinta aan imtixaanka galayo?",
+      "Jadwalka imtixaanka xaggee lagu soo dhejiyaa?",
+      "App-ka jaamacadda ma laga helayaa jadwalka?",
+      "WhatsApp-ka ardayda ma lagu soo diraa jadwalka?"
+    ],
+    "questions_en": [
+      "Where can I find the exam timetable?",
+      "How can I know my examination date?",
+      "Where is the examination schedule posted?",
+      "Is the exam timetable available on the university app?",
+      "Is the timetable shared in the students' WhatsApp group?"
+    ],
+    "so": "Jadwalka imtixaanka waxaad ka heli kartaa saddex meelood: waxaa lagu soo dhejiyaa darbiga jaamacadda, waxaa lagu wadaagaa WhatsApp Group-ka ardayda, sidoo kale waxaad ka arki kartaa App-ka jaamacadda.",
+    "en": "You can find the examination timetable in three places: it is posted on the university notice board, shared in the students' WhatsApp group, and uploaded to the university app.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_3"
+  },
+  {
+    "questions": [
+      "Waa maxay xeerarka imtixaanka?",
+      "Maxaa mamnuuc ka ah marka imtixaanka la galayo?",
+      "Ma isticmaali karaa wax aan la ii oggolayn inta imtixaanku socdo?",
+      "Ma dhaafi karaa waqtiga la ii qabtay imtixaanka?",
+      "Maxaan ka taxaddaraa marka aan imtixaanka galayo?",
+      "What are the examination rules?",
+      "What is prohibited during an examination?",
+      "Can I use unauthorized materials during the exam?",
+      "Can I exceed the allocated examination time?",
+      "What should I be careful about during an examination?"
+    ],
+    "questions_so": [
+      "Waa maxay xeerarka imtixaanka?",
+      "Maxaa mamnuuc ka ah marka imtixaanka la galayo?",
+      "Ma isticmaali karaa wax aan la ii oggolayn inta imtixaanku socdo?",
+      "Ma dhaafi karaa waqtiga la ii qabtay imtixaanka?",
+      "Maxaan ka taxaddaraa marka aan imtixaanka galayo?"
+    ],
+    "questions_en": [
+      "What are the examination rules?",
+      "What is prohibited during an examination?",
+      "Can I use unauthorized materials during the exam?",
+      "Can I exceed the allocated examination time?",
+      "What should I be careful about during an examination?"
+    ],
+    "so": "Marka aad imtixaanka galayso, waa inaad ka fogaataa khiyaanada (cheating), sababtoo ah waa mamnuuc. Sidoo kale waa inaad ku ekaataa waqtiga loogu talagalay imtixaanka, mana dhaafi kartid.",
+    "en": "During the examination, you must avoid cheating because it is prohibited. You must also complete your exam within the allocated time and not exceed it.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_4"
+  },
+  {
+    "questions": [
+      "Maxaa la iga rabaa si aan imtixaanka u galo?",
+      "Student ID ma u baahanahay marka aan imtixaanka galayo?",
+      "Lacagta ma inaan bixiyo ka hor imtixaanka?",
+      "Attendance-kaygu ma muhiim ayuu u yahay gelitaanka imtixaanka?",
+      "Maxaan soo qaataa maalinta imtixaanka?",
+      "What do I need to sit for an examination?",
+      "Do I need my student ID to enter the exam?",
+      "Must I pay my fees before the examination?",
+      "Is attendance important for exam eligibility?",
+      "What should I bring on examination day?"
+    ],
+    "questions_so": [
+      "Maxaa la iga rabaa si aan imtixaanka u galo?",
+      "Student ID ma u baahanahay marka aan imtixaanka galayo?",
+      "Lacagta ma inaan bixiyo ka hor imtixaanka?",
+      "Attendance-kaygu ma muhiim ayuu u yahay gelitaanka imtixaanka?",
+      "Maxaan soo qaataa maalinta imtixaanka?"
+    ],
+    "questions_en": [
+      "What do I need to sit for an examination?",
+      "Do I need my student ID to enter the exam?",
+      "Must I pay my fees before the examination?",
+      "Is attendance important for exam eligibility?",
+      "What should I bring on examination day?"
+    ],
+    "so": "Si aad imtixaanka u gasho, waa inaad soo qaadataa Student ID-gaaga, bixisaa lacagaha lagaa rabo, sidoo kalena aad tahay arday wax ka barta jaamacadda.",
+    "en": "To sit for an examination, you must bring your Student ID, pay the required fees, and be a registered student of the university.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_5"
+  },
+  {
+    "questions": [
+      "Maxaa igu dhacaya haddii aan imtixaanka khiyaano ka sameeyo?",
+      "Waa maxay ciqaabta cheating-ka?",
+      "Haddii la igu qabto anigoo khiyaamaynaya maxaa la igu samaynayaa?",
+      "Ardayga cheating sameeya ma laga joojin karaa maaddada?",
+      "Ciqaab noocee ah ayaa la mariyaa qofka imtixaanka khiyaameeya?",
+      "What happens if I cheat during an examination?",
+      "What is the penalty for examination cheating?",
+      "What happens if I am caught cheating?",
+      "Can a student be suspended from a subject for cheating?",
+      "What disciplinary action is taken against students who cheat?"
+    ],
+    "questions_so": [
+      "Maxaa igu dhacaya haddii aan imtixaanka khiyaano ka sameeyo?",
+      "Waa maxay ciqaabta cheating-ka?",
+      "Haddii la igu qabto anigoo khiyaamaynaya maxaa la igu samaynayaa?",
+      "Ardayga cheating sameeya ma laga joojin karaa maaddada?",
+      "Ciqaab noocee ah ayaa la mariyaa qofka imtixaanka khiyaameeya?"
+    ],
+    "questions_en": [
+      "What happens if I cheat during an examination?",
+      "What is the penalty for examination cheating?",
+      "What happens if I am caught cheating?",
+      "Can a student be suspended from a subject for cheating?",
+      "What disciplinary action is taken against students who cheat?"
+    ],
+    "so": "Haddii arday lagu qabto khiyaano imtixaan, waxaa la marinayaa xeerka ciqaabta imtixaanka. Ciqaabta waxaa ka mid ah in ardayga laga joojiyo maaddada uu imtixaanka ku khiyaameeyay.",
+    "en": "If a student is caught cheating during an examination, the examination disciplinary rules will be applied. The penalty includes suspension from the subject in which the student cheated.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_6"
+  },
+  {
+    "questions": [
+      "Goorma ayaa natiijooyinka imtixaanka la soo saaraa?",
+      "Xaggee ayaan ka arki karaa natiijadayda?",
+      "Sideen ku ogaan karaa dhibcaha aan keenay?",
+      "Natiijada imtixaanka App-ka ma laga helayaa?",
+      "Portal-ka jaamacadda ma ka hubin karaa natiijadayda?",
+      "When are examination results released?",
+      "Where can I check my exam results?",
+      "How can I know my examination marks?",
+      "Are exam results available on the university app?",
+      "Can I check my results through the university portal?"
+    ],
+    "questions_so": [
+      "Goorma ayaa natiijooyinka imtixaanka la soo saaraa?",
+      "Xaggee ayaan ka arki karaa natiijadayda?",
+      "Sideen ku ogaan karaa dhibcaha aan keenay?",
+      "Natiijada imtixaanka App-ka ma laga helayaa?",
+      "Portal-ka jaamacadda ma ka hubin karaa natiijadayda?"
+    ],
+    "questions_en": [
+      "When are examination results released?",
+      "Where can I check my exam results?",
+      "How can I know my examination marks?",
+      "Are exam results available on the university app?",
+      "Can I check my results through the university portal?"
+    ],
+    "so": "Natiijada imtixaanka waxaad ka hubin kartaa App-ka jaamacadda ama Student Portal-ka. Halkaas ayaad ka arki kartaa natiijadaada.",
+    "en": "You can check your examination results through the university app or the Student Portal. Your results are available there.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_7"
+  },
+  {
+    "questions": [
+      "Sidee loo xisaabiyaa GPA-da?",
+      "GPA intee le'eg ayaan u baahanahay si aan u gudbo?",
+      "Imisa GPA ayaa Pass ah?",
+      "GPA ka yar 2 ma Fail baa?",
+      "Waa maxay nidaamka darajaynta ee jaamacadda?",
+      "How is GPA calculated?",
+      "What GPA do I need to pass?",
+      "What is the minimum passing GPA?",
+      "Is a GPA below 2 considered a fail?",
+      "What is the university grading system?"
+    ],
+    "questions_so": [
+      "Sidee loo xisaabiyaa GPA-da?",
+      "GPA intee le'eg ayaan u baahanahay si aan u gudbo?",
+      "Imisa GPA ayaa Pass ah?",
+      "GPA ka yar 2 ma Fail baa?",
+      "Waa maxay nidaamka darajaynta ee jaamacadda?"
+    ],
+    "questions_en": [
+      "How is GPA calculated?",
+      "What GPA do I need to pass?",
+      "What is the minimum passing GPA?",
+      "Is a GPA below 2 considered a fail?",
+      "What is the university grading system?"
+    ],
+    "so": "Nidaamka GPA-da jaamacaddu wuxuu ku salaysan yahay 5 ilaa 2. Haddii GPA-gaagu yahay 2 ama ka badan, waad gudubtay (Pass). Haddii uu ka hooseeyo 2, waxaad tahay Fail.",
+    "en": "The university's GPA grading scale ranges from 5 to 2. A GPA of 2 or above is considered a pass, while a GPA below 2 is considered a fail.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_8"
+  },
+  {
+    "questions": [
+      "Sidee loo qaybiyaa dhibcaha maaddada?",
+      "Attendance-ku imisa ayuu ka yahay dhibcaha?",
+      "Midterm-ku boqolkiiba imisa ayuu yahay?",
+      "Assignment-ku imisa dhibcood ayuu leeyahay?",
+      "Final-ku boqolkiiba imisa ayuu ka yahay wadarta dhibcaha?",
+      "Sidee ayaa loo xisaabiyaa dhibcaha semester-ka?",
+      "How are course marks distributed?",
+      "What percentage is allocated to attendance?",
+      "How much is the midterm worth?",
+      "What percentage is assigned to assignments?",
+      "How much does the final exam contribute?",
+      "How are semester marks calculated?"
+    ],
+    "questions_so": [
+      "Sidee loo qaybiyaa dhibcaha maaddada?",
+      "Attendance-ku imisa ayuu ka yahay dhibcaha?",
+      "Midterm-ku boqolkiiba imisa ayuu yahay?",
+      "Assignment-ku imisa dhibcood ayuu leeyahay?",
+      "Final-ku boqolkiiba imisa ayuu ka yahay wadarta dhibcaha?",
+      "Sidee ayaa loo xisaabiyaa dhibcaha semester-ka?"
+    ],
+    "questions_en": [
+      "How are course marks distributed?",
+      "What percentage is allocated to attendance?",
+      "How much is the midterm worth?",
+      "What percentage is assigned to assignments?",
+      "How much does the final exam contribute?",
+      "How are semester marks calculated?"
+    ],
+    "so": "Dhibcaha maaddada waxaa loo qaybiyaa sidan:\nMidterm: 20%\nAssignment / Class Activity: 20%\nAttendance: 10%\nFinal Examination: 50%",
+    "en": "Course marks are distributed as follows:\nMidterm: 20%\nAssignment / Class Activity: 20%\nAttendance: 10%\nFinal Examination: 50%",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_9"
+  },
+  {
+    "questions": [
+      "Sideen rafcaan uga qaadan karaa natiijadayda?",
+      "Haddii aanan ku qanacsanayn dhibcahayga maxaan sameeyaa?",
+      "Ma codsan karaa in warqaddayda dib loo saxo?",
+      "Re-marking sidee loo codsadaa?",
+      "Lacag ma laga bixiyaa dib-u-eegista imtixaanka?",
+      "Maxaa dhacaya haddii dhibcahaygu isbeddeli waayaan?",
+      "How can I appeal my examination result?",
+      "What should I do if I am not satisfied with my marks?",
+      "Can I request my exam paper to be remarked?",
+      "How do I apply for re-marking?",
+      "Is there a fee for re-marking?",
+      "What happens if my marks remain unchanged?"
+    ],
+    "questions_so": [
+      "Sideen rafcaan uga qaadan karaa natiijadayda?",
+      "Haddii aanan ku qanacsanayn dhibcahayga maxaan sameeyaa?",
+      "Ma codsan karaa in warqaddayda dib loo saxo?",
+      "Re-marking sidee loo codsadaa?",
+      "Lacag ma laga bixiyaa dib-u-eegista imtixaanka?",
+      "Maxaa dhacaya haddii dhibcahaygu isbeddeli waayaan?"
+    ],
+    "questions_en": [
+      "How can I appeal my examination result?",
+      "What should I do if I am not satisfied with my marks?",
+      "Can I request my exam paper to be remarked?",
+      "How do I apply for re-marking?",
+      "Is there a fee for re-marking?",
+      "What happens if my marks remain unchanged?"
+    ],
+    "so": "Haddii aadan ku qanacsanayn natiijadaada, waxaad qori kartaa warqad codsi ah si dib loogu eego imtixaankaaga. Codsiga re-marking-ku lacag ma laha. Haddii dib-u-eegista lagu ogaado in dhibcahaagu sax ahaayeen oo aan waxba laga beddelin, waxaa lagaa jarayaa 10 marks.",
+    "en": "If you are not satisfied with your examination result, you can write an application requesting a re-marking of your exam paper. There is no fee for re-marking. If the review confirms that your original marks were correct and no changes are made, 10 marks will be deducted.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_10"
+  },
+  {
+    "questions": [
+      "Sideen ku geli karaa imtixaanka Resit-ka?",
+      "Goorma ayaa la qaadaa Supplementary Exam-ka?",
+      "Ardayga ku dhacaa ma geli karaa imtixaan kale?",
+      "Jadwal gaar ah ma loo sameeyaa ardayda Resit-ka galaysa?",
+      "Resit Exam-ku lacag ma leeyahay?",
+      "Immisa ayaa laga bixiyaa imtixaanka Resit-ka?",
+      "How can I sit for a resit examination?",
+      "When are supplementary exams conducted?",
+      "Can students who fail take another examination?",
+      "Is a separate timetable prepared for resit students?",
+      "Is there a fee for the resit examination?",
+      "How much does the resit exam cost?"
+    ],
+    "questions_so": [
+      "Sideen ku geli karaa imtixaanka Resit-ka?",
+      "Goorma ayaa la qaadaa Supplementary Exam-ka?",
+      "Ardayga ku dhacaa ma geli karaa imtixaan kale?",
+      "Jadwal gaar ah ma loo sameeyaa ardayda Resit-ka galaysa?",
+      "Resit Exam-ku lacag ma leeyahay?",
+      "Immisa ayaa laga bixiyaa imtixaanka Resit-ka?"
+    ],
+    "questions_en": [
+      "How can I sit for a resit examination?",
+      "When are supplementary exams conducted?",
+      "Can students who fail take another examination?",
+      "Is a separate timetable prepared for resit students?",
+      "Is there a fee for the resit examination?",
+      "How much does the resit exam cost?"
+    ],
+    "so": "Ardayda galaysa Resit ama Supplementary Examination waxaa loo sameeyaa jadwal gaar ah. Lacagta imtixaanka Resit-ku waa $15.",
+    "en": "A separate timetable is prepared for students taking the resit or supplementary examination. The resit examination fee is $15.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_11"
+  },
+  {
+    "questions": [
+      "Haddii aan imtixaanka seego maxaan sameeyaa?",
+      "Haddii aan xanuunsado oo aan imtixaanka imaan waayo maxaa dhacaya?",
+      "Haddii xaalad degdeg ahi igu timaaddo oo aan imtixaanka seego maxaan sameeyaa?",
+      "Ma heli karaa fursad kale haddii aan imtixaanka seego?",
+      "Ma la ii qaban karaa imtixaan kale haddii aan maalinta imtixaanka maqnaado?",
+      "What should I do if I miss an examination?",
+      "What happens if I am sick and cannot attend the exam?",
+      "What if I miss an exam due to an emergency?",
+      "Can I get another chance if I miss an examination?",
+      "Can another exam be arranged if I am absent on examination day?"
+    ],
+    "questions_so": [
+      "Haddii aan imtixaanka seego maxaan sameeyaa?",
+      "Haddii aan xanuunsado oo aan imtixaanka imaan waayo maxaa dhacaya?",
+      "Haddii xaalad degdeg ahi igu timaaddo oo aan imtixaanka seego maxaan sameeyaa?",
+      "Ma heli karaa fursad kale haddii aan imtixaanka seego?",
+      "Ma la ii qaban karaa imtixaan kale haddii aan maalinta imtixaanka maqnaado?"
+    ],
+    "questions_en": [
+      "What should I do if I miss an examination?",
+      "What happens if I am sick and cannot attend the exam?",
+      "What if I miss an exam due to an emergency?",
+      "Can I get another chance if I miss an examination?",
+      "Can another exam be arranged if I am absent on examination day?"
+    ],
+    "so": "Haddii aad imtixaanka seegto, waxaa laguu qabanayaa imtixaan kale oo loo yaqaan Re-exam si aad dib ugu gasho imtixaanka.",
+    "en": "If you miss an examination, you will be given another examination opportunity called a Re-exam.",
+    "source": "CITYCOT_Examination.docx",
+    "id": "citycot_examination_12"
+  },
+  {
+    "questions": [
+      "Goorma ayaa la is-diiwaangelinayaa?",
+      "Waa maxay waqtiga ugu dambeeya ee registration-ka?",
+      "When does registration open and close?",
+      "What is the registration deadline?",
+      "When does Semester II start?",
+      "Goorma ayuu bilaabmaa Semester II?"
+    ],
+    "questions_so": [
+      "Goorma ayaa la is-diiwaangelinayaa?",
+      "Waa maxay waqtiga ugu dambeeya ee registration-ka?",
+      "Goorma ayuu bilaabmaa Semester II?"
+    ],
+    "questions_en": [
+      "When does registration open and close?",
+      "What is the registration deadline?",
+      "When does Semester II start?"
+    ],
+    "so": "Jadwalka rasmiga ah ee diiwaangelinta waxaa soo saara Registrar Office. Jadwalku wuxuu tilmaamaa furitaanka iyo xiritaanka registration-ka, late registration, add/drop, ka-bixidda koorsooyinka, beddelka barnaamijka, lacag-bixinta iyo imtixaannada. Xogta hadda la hayo waxay sheegaysaa in Semester I fasalladu bilaabmeen 27–28 September 2026, orientation-kuna ahaa 10–15 October 2026. Lacagta Semester I waxaa loo qaybiyey 70% (1–7 November 2026) iyo 30% (1–7 December 2026). Semester II wuxuu bilaabanayaa 2 February 2027.",
+    "en": "The official registration calendar is issued by the Registrar Office. It shows registration opening and closing dates, late registration, add/drop, course withdrawal, programme changes, payments, and exams. The available information says Semester I classes started on 27–28 September 2026, and orientation was 10–15 October 2026. Semester I payment is 70% (1–7 November 2026) and 30% (1–7 December 2026). Semester II starts on 2 February 2027.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_1"
+  },
+  {
+    "questions": [
+      "Waraaqo noocee ah ayaa la iga rabaa?",
+      "Maxaan u baahanahay si aan enrolment u sameeyo?",
+      "What documents do I need to register?",
+      "What should I bring for enrolment?"
+    ],
+    "questions_so": [
+      "Waraaqo noocee ah ayaa la iga rabaa?",
+      "Maxaan u baahanahay si aan enrolment u sameeyo?"
+    ],
+    "questions_en": [
+      "What documents do I need to register?",
+      "What should I bring for enrolment?"
+    ],
+    "so": "Haddii aad markii ugu horreysay is-diiwaangelinayso, keen warqadda admission-ka iyo Admission Acceptance Form, shahaadada dugsiga sare iyo transcript-ka oo asal ah, National ID ama baasaboor, laba sawir baasaboor, shahaadada caafimaadka, shahaadada dhalashada, rasiidka $20 registration fee iyo lacagta semester-ka. Haddii aad hore u ahayd arday Citycot, waa inaad ka gudubtay semester-kii hore, GPA-gaagu ka sarreeyaa 2.0, aadan ku harin wax ka badan 3 course, sidoo kalena aad haysataa Student ID iyo caddaynta lacag-bixinta.",
+    "en": "If this is your first registration, bring your admission letter and Admission Acceptance Form, original secondary school certificate and transcript, National ID or passport, two passport-size photos, medical certificate, birth certificate, the $20 registration-fee receipt, and your semester-fee payment. If you have studied at Citycot before, you must have passed the previous semester, have a GPA above 2.0, have no more than three failed courses, and have your Student ID and proof of payment.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_2"
+  },
+  {
+    "questions": [
+      "Ma is-diiwaangelin karaa anigoo waqtiga dhaafay?",
+      "Haddii aan soo daaho maxaa la iga rabaa?",
+      "Can I register late?",
+      "I missed the registration deadline. What can I do?"
+    ],
+    "questions_so": [
+      "Ma is-diiwaangelin karaa anigoo waqtiga dhaafay?",
+      "Haddii aan soo daaho maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "Can I register late?",
+      "I missed the registration deadline. What can I do?"
+    ],
+    "so": "Waxaad codsan kartaa inta lagu jiro muddada late registration-ka ee la ansixiyey. U gudbi codsi qoraal ah oo sharxaya sababta aad u daahday. Records Officer ayaa hubinaya codsiga, Registrar-kuna wuu ansixin karaa ama diidi karaa. Haddii muddada late registration-ku dhammaatay, buuxi Exceptional Admission/Registration Request (Form-16). Dukumentiga laguma sheegin ganaax gaar ah oo late registration ah. Hase yeeshee, lacag kaa maqan waxay dib u dhigi kartaa diiwaangelintaada, waxayna kaa hor istaagi kartaa imtixaanka.",
+    "en": "You may apply during the approved late-registration period. Submit a written request explaining why you are late. The Records Officer checks it, and the Registrar may approve or reject it. If late registration has ended, complete the Exceptional Admission/Registration Request (Form-16). The document does not list a specific late-registration fine. However, unpaid fees may delay your registration and prevent you from taking exams.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_3"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan maaddo ku daro ama ka saaro. Sideen sameeyaa?",
+      "Ma beddeli karaa koorsooyinkii aan doortay?",
+      "How can I add or drop a course?",
+      "Can I change my registered courses?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan maaddo ku daro ama ka saaro. Sideen sameeyaa?",
+      "Ma beddeli karaa koorsooyinkii aan doortay?"
+    ],
+    "questions_en": [
+      "How can I add or drop a course?",
+      "Can I change my registered courses?"
+    ],
+    "so": "Buuxi Add/Drop Form oo u gudbi inta lagu jiro muddada add/drop ee la shaaciyey. Records Officer ayaa codsiga habaynaya, ku darista koorsaduna waxay u baahan tahay oggolaanshaha kulliyadda. Habraacu wuxuu qaadan karaa ilaa 5 maalmood oo shaqo. Koorso laguma dari karo haddii aadan buuxin prerequisite-keeda, ay ka baxsan tahay manhajkaaga, ama ay kaa dhigeyso inaad qaadato course ka badan xadka la oggol yahay adigoon fasax haysan.",
+    "en": "Complete the Add/Drop Form and submit it during the announced add/drop period. The Records Officer processes the request, and adding a course requires faculty approval. The process may take up to five working days. You cannot add a course if you have not met its prerequisites, if it is outside your curriculum, or if it puts you above the allowed course load without approval.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_4"
+  },
+  {
+    "questions": [
+      "Goorma ayaan helayaa lambarka ardayga?",
+      "Kaarka jaamacadda xaggee ka qaataa?",
+      "How do I get my Student ID and student card?",
+      "When will my student ID be ready?"
+    ],
+    "questions_so": [
+      "Goorma ayaan helayaa lambarka ardayga?",
+      "Kaarka jaamacadda xaggee ka qaataa?"
+    ],
+    "questions_en": [
+      "How do I get my Student ID and student card?",
+      "When will my student ID be ready?"
+    ],
+    "so": "Student ID number-ka waxaa kuu sameynaya Registrar-ka iyo ICT marka enrolment-kaagu dhammaado, muddo 3 maalmood oo shaqo gudahood. Kaarka ardayga waxaad ka qaadanaysaa Xafiiska Registrar-ka. Soo qaado rasiidka diiwaangelinta iyo sawir. Khidmadda kaarku waa $10. Fadlan kaarkaaga mar walba qaado, gaar ahaan markaad imtixaan gelayso.",
+    "en": "The Registrar and ICT will create your Student ID within three working days after your enrolment is complete. Collect your student card from the Registrar Office. Bring your registration receipt and a photo. The card costs $10. Please carry it with you, especially when taking exams.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_5"
+  },
+  {
+    "questions": [
+      "Haddii student card iga lumo sideen mid kale ku helaa?",
+      "Kaarkayga waan waayey, maxaa la iga rabaa?",
+      "I lost my student card. How can I get another one?",
+      "What should I do if my student ID card is lost?"
+    ],
+    "questions_so": [
+      "Haddii student card iga lumo sideen mid kale ku helaa?",
+      "Kaarkayga waan waayey, maxaa la iga rabaa?"
+    ],
+    "questions_en": [
+      "I lost my student card. How can I get another one?",
+      "What should I do if my student ID card is lost?"
+    ],
+    "so": "Waan ka xumahay inaad lumisay. Fadlan tag Xafiiska Registrar-ka si kaar cusub laguugu sameeyo. Bixi $5 ganaaxa beddelka, kadibna keen rasiidka lacag-bixinta. Xusuusnow in kaarka ardayga loo baahan yahay marka imtixaanka la gelayo.",
+    "en": "Sorry you lost it. Please visit the Registrar Office to request a replacement card. Pay the $5 replacement fine and bring the payment receipt. Remember, you need your student card to enter exams.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_6"
+  },
+  {
+    "questions": [
+      "Portal-ka ardayga sideen ku furaa?",
+      "Student ID iyo password-kayga sideen u isticmaalaa?",
+      "How do I log in to my student portal?",
+      "I cannot access my student portal. What should I do?"
+    ],
+    "questions_so": [
+      "Portal-ka ardayga sideen ku furaa?",
+      "Student ID iyo password-kayga sideen u isticmaalaa?"
+    ],
+    "questions_en": [
+      "How do I log in to my student portal?",
+      "I cannot access my student portal. What should I do?"
+    ],
+    "so": "Fur bogga login-ka ee ay kuu tilmaameen shaqaalaha ICT. Geli Student ID-gaaga iyo password-ka ku meel gaarka ah ee lagu siiyey. Markaad gasho, samee password cusub oo ugu yaraan 8 xaraf ah, kana kooban xarfo, lambarro iyo calaamad. Ha isticmaalin magacaaga ama lambarka telefoonkaaga, hana la wadaagin password-kaaga qof kale. Ka bax oo mar kale gal si aad u hubiso inuu shaqaynayo. Haddii aad weli geli kari weydo, la xiriir Xafiiska Registrar-ka.",
+    "en": "Open the login page provided by ICT staff. Enter your Student ID and the temporary password you received. After logging in, create a new password with at least eight characters, including letters, numbers, and a symbol. Do not use your name or phone number, and do not share your password. Log out and sign in again to check it works. If you still cannot log in, contact the Registrar Office.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_7"
+  },
+  {
+    "questions": [
+      "Transcript-ka xaggee laga codsadaa?",
+      "Intee ayuu transcript-ku qaataa?",
+      "How can I request my transcript?",
+      "How long does it take to get a transcript?"
+    ],
+    "questions_so": [
+      "Transcript-ka xaggee laga codsadaa?",
+      "Intee ayuu transcript-ku qaataa?"
+    ],
+    "questions_en": [
+      "How can I request my transcript?",
+      "How long does it take to get a transcript?"
+    ],
+    "so": "Codsiga transcript-ka u gudbi Xafiiska Registrar-ka, adigoo wata aqoonsigaaga. Arday hadda dhigta, arday qalinjebiyey ama qof saddexaad oo la oggolaaday ayaa codsan kara. Registrar-ku wuxuu hubinayaa inaysan jirin lacag ama waajibaad maktabadeed oo kaa maqan. Haddii ay jiraan, marka hore ka clear garee Maaliyadda ama Maktabadda. Muddada lagu sheegay dukumentiga waa 5–10 maalmood oo shaqo. Transcript-ka qalinjebinta wuxuu ku jiraa khidmadda qalinjebinta ee $250.",
+    "en": "Submit your transcript request to the Registrar Office and bring your ID. Current students, graduates, or an authorized third party may apply. The Registrar checks whether you have unpaid fees or library obligations. Clear them with Finance or the Library first if needed. The stated processing time is 5–10 working days. The graduation transcript is included in the $250 graduation fee.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_8"
+  },
+  {
+    "questions": [
+      "Sidee loo qaataa degree certificate-ka?",
+      "Maxaa la iga rabaa si aan shahaadada u helo?",
+      "When can I collect my graduation certificate?",
+      "How do I receive my degree certificate?"
+    ],
+    "questions_so": [
+      "Sidee loo qaataa degree certificate-ka?",
+      "Maxaa la iga rabaa si aan shahaadada u helo?"
+    ],
+    "questions_en": [
+      "When can I collect my graduation certificate?",
+      "How do I receive my degree certificate?"
+    ],
+    "so": "Shahaadadaada waxaa lagu siinayaa kadib marka la hubiyo inaad dhammaysay dhammaan shuruudaha barnaamijkaaga. Kulliyadda ayaa hubinaysa waxbarashadaada, Registrar-kuna wuxuu xaqiijinayaa diiwaankaaga isagoo adeegsanaya Form-18. Marka lagugu daro liiska qalinjebiyayaasha ee la ansixiyey, waxaad Xafiiska Registrar-ka ka helaysaa transcript-ka iyo shahaadada. Khidmadda qalinjebintu waa $250; Diploma Certificate-kuna waa $120.",
+    "en": "Your certificate is issued after the university confirms that you have completed all programme requirements. Your faculty checks your academic work, and the Registrar verifies your record using Form-18. Once you are on the approved graduation list, you can collect your transcript and certificate from the Registrar Office. The graduation fee is $250; the Diploma Certificate costs $120.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_9"
+  },
+  {
+    "questions": [
+      "Waxaan u baahanahay student confirmation letter. Xaggee ka helaa?",
+      "Jaamacaddu ma ii qori kartaa warqad ardaynimo?",
+      "How can I get a student confirmation letter?",
+      "Can I get a letter proving that I study at Citycot?"
+    ],
+    "questions_so": [
+      "Waxaan u baahanahay student confirmation letter. Xaggee ka helaa?",
+      "Jaamacaddu ma ii qori kartaa warqad ardaynimo?"
+    ],
+    "questions_en": [
+      "How can I get a student confirmation letter?",
+      "Can I get a letter proving that I study at Citycot?"
+    ],
+    "so": "Haa. Tag Xafiiska Registrar-ka oo ka codso warqad qoraal ah oo xaqiijinaysa inaad jaamacadda ka diiwaangashan tahay. Haddii aad u baahan tahay Testimonial Certificate, khidmaddiisu waa $10.",
+    "en": "Yes. Visit the Registrar Office and request a written letter confirming that you are registered at the university. If you need a Testimonial Certificate, the fee is $10.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_10"
+  },
+  {
+    "questions": [
+      "Xog khaldan ayaa student record-kayga ku jirta. Sideen u beddelaa?",
+      "Sideen u saxaa magaca ku jira system-ka?",
+      "My name or details are wrong in the system. How can I fix them?",
+      "How do I correct my student record?"
+    ],
+    "questions_so": [
+      "Xog khaldan ayaa student record-kayga ku jirta. Sideen u beddelaa?",
+      "Sideen u saxaa magaca ku jira system-ka?"
+    ],
+    "questions_en": [
+      "My name or details are wrong in the system. How can I fix them?",
+      "How do I correct my student record?"
+    ],
+    "so": "Buuxi Academic Record Correction Form (Form-15). Ku qor Student ID-gaaga, xogta khaldan iyo xogta saxda ah. Ku lifaaq caddayn rasmi ah sida National ID, baasaboor, shahaadada dugsiga sare ama shahaadada dhalashada. Records Officer ayaa hubinaya codsiga, maamulka awoodda lehna wuu ansixinayaa. Marka la ansixiyo, xogta SIS ayaa la saxayaa, HEMIS-na waa la cusboonaysiinayaa. Muddada lagu sheegay waa 5 maalmood oo shaqo kadib xaqiijinta.",
+    "en": "Complete the Academic Record Correction Form (Form-15). Include your Student ID, the incorrect information, and the correct information. Attach official proof such as your National ID, passport, secondary school certificate, or birth certificate. The Records Officer checks the request, and authorized management approves it. After approval, your SIS record is corrected and HEMIS is updated. The stated time is five working days after verification.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_11"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan course kale u wareego. Sideen sameeyaa?",
+      "Ma ka wareegi karaa kulliyaddayda?",
+      "Can I change my department or programme?",
+      "How do I transfer to another programme?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan course kale u wareego. Sideen sameeyaa?",
+      "Ma ka wareegi karaa kulliyaddayda?"
+    ],
+    "questions_en": [
+      "Can I change my department or programme?",
+      "How do I transfer to another programme?"
+    ],
+    "so": "Haa. Beddelka barnaamijka waxaa la oggol yahay labada toddobaad ee ugu horreeya semester-ka. Buuxi Internal Programme Transfer Form (Form-08). Academic adviser-ka ayaa dib u eegaya, waxaana la hubinayaa inaad buuxiso shuruudaha barnaamijka cusub. Kulliyadda cusub ayaa ansixinaysa, kadibna Registrar-ka ayaa dhammeystiraya. Habraacu wuxuu qaadan karaa 10 maalmood oo shaqo kadib codsi dhammaystiran.",
+    "en": "Yes. Programme changes are allowed during the first two weeks of the semester. Complete the Internal Programme Transfer Form (Form-08). Your academic adviser reviews it, and the university checks whether you meet the new programme requirements. The new faculty approves it, and the Registrar completes the process. It may take ten working days after a complete application.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_12"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan subaxda ka wareego galabta. Ma suurtagal baa?",
+      "Sideen u beddelaa study mode-kayga?",
+      "Can I change from morning to evening classes?",
+      "How do I change my study shift?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan subaxda ka wareego galabta. Ma suurtagal baa?",
+      "Sideen u beddelaa study mode-kayga?"
+    ],
+    "questions_en": [
+      "Can I change from morning to evening classes?",
+      "How do I change my study shift?"
+    ],
+    "so": "Haa, codsiga beddelka shift-ka ama study mode-ka kala hadal Dean-kaaga iyo Registrar Office. Fadlan ogow in lacagta semester-ku ku kala duwanaan karto barnaamijyada.",
+    "en": "Please discuss a shift or study-mode change with your Dean and the Registrar Office. Keep in mind that semester fees may differ between programmes.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_13"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan hal semester fasax qaato. Sideen u codsadaa?",
+      "Ma dib u dhigi karaa waxbarashada muddo?",
+      "Can I pause my studies for a semester?",
+      "How do I apply for a study break?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan hal semester fasax qaato. Sideen u codsadaa?",
+      "Ma dib u dhigi karaa waxbarashada muddo?"
+    ],
+    "questions_en": [
+      "Can I pause my studies for a semester?",
+      "How do I apply for a study break?"
+    ],
+    "so": "Haa. Buuxi Student Status Change Form (Form-14), una gudbi Registrar-ka adigoo sii maraya Dean-kaaga. Codsigaaga waxaa lagu samaynayaa dib-u-eegis tacliimeed iyo maaliyadeed. La xiriir Registrar-ka saddexda toddobaad ee ugu horreeya semester-ka; haddii kale waxaa laga yaabaa inaad bixiso lacagta semester-ka oo dhan. Haddii laguu oggolaado, muddada fasaxa laguma darayo muddada ugu badan ee waxbarashada. Markaad soo laabanayso, raac habka Readmission. Haddii uu yahay fasax gaaban, ogeysii Student Affairs Office iyo macallinka koorsada.",
+    "en": "Yes. Complete the Student Status Change Form (Form-14) and submit it to the Registrar through your Dean. Your academic and financial status will be reviewed. Contact the Registrar during the first three weeks of the semester; otherwise, you may have to pay the full semester fee. If approved, the break does not count toward the maximum study period. When you return, follow the Readmission process. For a short leave, inform Student Affairs and your course lecturer.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_14"
+  },
+  {
+    "questions": [
+      "Waxaan rabaa inaan jaamacadda ka tago. Maxaan sameeyaa?",
+      "Sidee loo sameeyaa withdrawal?",
+      "How can I officially withdraw from Citycot?",
+      "I want to leave the university. What should I do?"
+    ],
+    "questions_so": [
+      "Waxaan rabaa inaan jaamacadda ka tago. Maxaan sameeyaa?",
+      "Sidee loo sameeyaa withdrawal?"
+    ],
+    "questions_en": [
+      "How can I officially withdraw from Citycot?",
+      "I want to leave the university. What should I do?"
+    ],
+    "so": "Buuxi Student Status Change Form (Form-14 – Withdrawal), una gudbi Registrar-ka adigoo sii maraya Dean-kaaga. Jaamacaddu waxay hubinaysaa xaaladdaada tacliimeed iyo clearance-ka lacagaha. Marka la ansixiyo, xaaladdaada SIS iyo HEMIS waxaa laga dhigayaa “Withdrawn”, waxaana lagu siinayaa xaqiijin qoraal ah. La xiriir Registrar-ka saddexda toddobaad ee ugu horreeya semester-ka; haddii kale waxaa lagaa rabaa lacagta semester-ka oo dhan. Haddii aad jaamacad kale u wareegayso, Transfer-Out Fee waa $80. Haddii aad mustaqbalka soo laabato, waxaad raacaysaa Readmission process.",
+    "en": "Complete the Student Status Change Form (Form-14 – Withdrawal) and submit it to the Registrar through your Dean. The university checks your academic status and financial clearance. After approval, your SIS and HEMIS status changes to “Withdrawn,” and you receive written confirmation. Contact the Registrar during the first three weeks of the semester; otherwise, you may have to pay the full semester fee. The Transfer-Out Fee is $80 if you are moving to another university. If you return later, you must follow the Readmission process.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_15"
+  },
+  {
+    "questions": [
+      "Shuruudaha graduation-ku maxay yihiin?",
+      "Imisa credit hours ayaan u baahanahay?",
+      "What do I need to graduate?",
+      "What are the graduation requirements?"
+    ],
+    "questions_so": [
+      "Shuruudaha graduation-ku maxay yihiin?",
+      "Imisa credit hours ayaan u baahanahay?"
+    ],
+    "questions_en": [
+      "What do I need to graduate?",
+      "What are the graduation requirements?"
+    ],
+    "so": "Si aad u qalinjebiso, waa inaad dhammaystirtaa dhammaan koorsooyinka iyo credit hours-ka barnaamijkaaga. Programme Booklet 2026/27 wuxuu sheegayaa 130–140 credit hours, iyadoo ku xiran barnaamijka. Waxaa kale oo lagaa rabaa Field Attachment (Semester 6), Internship (Semester 8), iyo qaybaha caafimaad ama shaybaar haddii barnaamijkaagu leeyahay. Mashruuca cilmi-baaristu wuxuu ka kooban yahay Research Project I (proposal, Semester 7) iyo Research Project II (thesis iyo difaac, Semester 8). CGPA-ga ugu yar waa 2.0, waana inaad bixisaa dhammaan lacagaha lagugu leeyahay. Khidmadda qalinjebintu waa $250: $125 Semester 7 iyo $125 Semester 8.",
+    "en": "To graduate, you must complete all courses and credit hours required by your programme. The 2026/27 Programme Booklet lists 130–140 credit hours, depending on the programme. You must also complete Field Attachment (Semester 6), Internship (Semester 8), and clinical or laboratory work if your programme requires it. The research project includes Research Project I (proposal, Semester 7) and Research Project II (thesis and defence, Semester 8). The minimum CGPA is 2.0, and all outstanding fees must be paid. The graduation fee is $250: $125 in Semester 7 and $125 in Semester 8.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_16"
+  },
+  {
+    "questions": [
+      "Taariikhdee ayay graduation ceremony-gu dhacaysaa?",
+      "Sideen uga qayb geli karaa xafladda qalinjebinta?",
+      "When is the graduation ceremony?",
+      "How can I attend the graduation ceremony?"
+    ],
+    "questions_so": [
+      "Taariikhdee ayay graduation ceremony-gu dhacaysaa?",
+      "Sideen uga qayb geli karaa xafladda qalinjebinta?"
+    ],
+    "questions_en": [
+      "When is the graduation ceremony?",
+      "How can I attend the graduation ceremony?"
+    ],
+    "so": "Jadwalka ku jira dukumentiga wuxuu sheegayaa in xafladda qalinjebintu tahay 12 December 2026. Si aad uga qaybgasho, waa inaad ku jirtaa liiska qalinjebiyayaasha ee Golaha Tacliintu ansixiyey, bixisay khidmadda qalinjebinta $250, isla markaana nadiifisay dhammaan waajibaadkaaga.",
+    "en": "The calendar in the document lists the graduation ceremony as 12 December 2026. To attend, you must be on the graduation list approved by the Academic Council, pay the $250 graduation fee, and clear all your outstanding obligations.\nTilmaamaha jawaabta chatbot-ka\nJawaabtu waa inay si toos ah ula hadashaa ardayga: “Hagaag, maadaama aad markii ugu horreysay is-diiwaangelinayso…”; ha oran “Ardayda cusub waxaa laga rabaa…”.\nHaddii ardaygu hore u sheegay inuu cusub yahay ama continuing student yahay, ha ku celin su’aasha kala saarista.\nSu’aalaha kala duwan ee ku jira qayb kasta waa tusaalooyin hadal oo isla ujeeddo ah; dhammaantood waa inay keenaan jawaabta ku habboon ee qaybtaas.\nHa isku darin jawaabaha mowduucyo kala duwan. Tusaale ahaan, su’aasha kaarka lumay ha ka jawaabin Student Portal ama transcript.\nHa ku darin xog aan ku jirin dukumentiga. Haddii taariikh ama faahfaahin is khilaafsan tahay, si cad ugu sheeg ardayga inuu Registrar Office ka xaqiijiyo.",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "id": "registrar_17"
+  },
+  {
+    "id": "registrar_registration_guidance",
+    "source": "Citycot_Registrar_Chatbot_Direct_Student_Answers_Final.docx",
+    "questions_so": [
+      "Sideen isu diiwaangeliyaa?"
+    ],
+    "questions_en": [
+      "How do I register?"
+    ],
+    "questions": [
+      "Sideen isu diiwaangeliyaa?",
+      "How do I register?"
+    ],
+    "so": "Markii ugu horreysay ee aad Citycot iska diiwaangelinayso:\nHagaag. Marka hore aqbal warqadda admission-ka, kadib buuxi Enrolment Form (Form-04). Soo gudbi dukumentiyada lagaa rabo, bixi $20 khidmadda diiwaangelinta iyo lacagta semester-ka. Marka enrolment-ka la dhammeeyo, Registrar-ka iyo ICT waxay kuu samaynayaan Student ID. Kadib waxaad diiwaangelinaysaa koorsooyinkaaga. Diiwaangelintaadu waxay dhammaanaysaa marka shuruudaha tacliinta, lacagta iyo maamulka la buuxiyo.\n\nHaddii aad hore arday uga ahayd Citycot:\nWaa hagaag. Marka hore hubi xaaladdaada tacliimeed. La kulan la-taliyahaaga tacliinta si aad u doorato koorsooyinka oo aad u hubiso prerequisites-kooda. Buuxi Course Registration Form (Form-05), kadibna ka hubi Maaliyadda in lacagtaadu clear tahay. Kulliyadda ayaa xaqiijinaysa koorsooyinka, Registrar-kuna wuxuu dhammeystirayaa diiwaangelinta.",
+    "en": "For first-time registration:\nAlright. First, accept your admission letter and complete the Enrolment Form (Form-04). Submit the required documents and pay the $20 registration fee and your semester fee. After enrolment, the Registrar and ICT will create your Student ID. Then you can register for your courses. Your registration is complete when the academic, payment, and administrative requirements are met.\n\nFor continuing students:\nAlright. First, check your academic status. Meet your academic adviser to choose your courses and check their prerequisites. Complete the Course Registration Form (Form-05), then make sure Finance has cleared your payment. Your faculty checks the courses, and the Registrar completes your registration."
+  }
+]
